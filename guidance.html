@@ -1,0 +1,1517 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+
+    <meta charset="utf-8" />
+    <title>FAQ | IRS HR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesdesign" name="author" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png">
+
+    <!-- plugin css -->
+    <link href="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css" rel="stylesheet"
+        type="text/css" />
+
+    <!-- Bootstrap Css -->
+    <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css" />
+    <!-- Icons Css -->
+    <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+    <!-- App Css-->
+    <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+    <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+
+<style>
+    .accordion{
+        width: 90%;
+        margin: auto;
+    }
+</style>
+</head>
+
+
+<body>
+
+    <!-- Begin page -->
+    <div id="layout-wrapper">
+
+        <header id="page-topbar">
+            <div class="navbar-header">
+                <div class="d-flex">
+
+                    <!-- LOGO -->
+                    <div class="navbar-brand-box">
+                        <a href="admin-index.html" class="logo logo-dark">
+                            <span class="logo-sm">
+                                <img src="assets/images/logo-dark.png" alt="" height="28">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/logo-dark.png" alt="" height="70">
+                            </span>
+                        </a>
+
+                        <a href="admin-index.html" class="logo logo-light">
+                            <span class="logo-sm">
+                                <img src="assets/images/logo-dark.png" alt="" height="22">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/logo-light.png" alt="" height="20">
+                            </span>
+                        </a>
+                    </div>
+
+                    <button type="button" class="btn btn-sm px-3 font-size-24 header-item waves-effect"
+                        id="vertical-menu-btn">
+                        <i class="mdi mdi-menu"></i>
+                    </button>
+
+
+                    <div class="topbar-social-icon me-3 d-none d-md-block">
+                        <ul class="list-inline title-tooltip m-0">
+
+
+
+
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Search input -->
+                <div class="search-wrap" id="search-wrap">
+                    <div class="search-bar">
+                        <input class="search-input form-control" placeholder="Search" />
+                        <a href="#" class="close-search toggle-search" data-target="#search-wrap">
+                            <i class="mdi mdi-close-circle"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="d-flex">
+                    <div class="dropdown d-none d-lg-inline-block">
+                        <button type="button" class="btn header-item toggle-search noti-icon waves-effect"
+                            data-target="#search-wrap">
+                            <i class="mdi mdi-magnify"></i>
+                        </button>
+                    </div>
+
+
+
+                    <div class="dropdown d-none d-lg-inline-block ms-1">
+                        <button type="button" class="btn header-item noti-icon waves-effect" data-toggle="fullscreen">
+                            <i class="mdi mdi-fullscreen"></i>
+                        </button>
+                    </div>
+
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item noti-icon waves-effect"
+                            id="page-header-notifications-dropdown" data-bs-toggle="dropdown" aria-haspopup="true"
+                            aria-expanded="false">
+                            <i class="mdi mdi-bell-outline bx-tada"></i>
+                            <span class="badge bg-danger rounded-pill">3</span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0"
+                            aria-labelledby="page-header-notifications-dropdown">
+                            <div class="p-3">
+                                <div class="row align-items-center">
+                                    <div class="col">
+                                        <h6 class="m-0"> Notifications </h6>
+                                    </div>
+                                    <div class="col-auto">
+                                        <a href="#!" class="small"> View All</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div data-simplebar style="max-height: 230px;">
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi1 rounded-circle font-size-16">
+                                                <i class="mdi mdi-passport text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Visa Expiry Reminders</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">John Doe’s visa expires in 30 days. </p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <!-- <img src="assets/images/users/avatar-3.jpg"
+                                            class="me-3 rounded-circle avatar-xs" alt="user-pic"> -->
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi2 rounded-circle font-size-16">
+                                                <i class="mdi mdi-file-document text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Missing Documents Alerts</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">3 employees have incomplete right-to-work documents.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi3 rounded-circle font-size-16">
+                                                <i class="mdi mdi-calendar-arrow-left text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Annual Leave Requests</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">Review 4 annual leave requests pending approval.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi4 rounded-circle font-size-16">
+                                                <i class="mdi mdi-close-thick text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Absence Alerts</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">David Smith has been absent for 3 consecutive days.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="p-2 border-top">
+                                <a class="btn btn-sm btn-link font-size-14 w-100 text-center" href="javascript:void(0)">
+                                    <i class="mdi mdi-arrow-right-circle me-1"></i> View More..
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <img class="rounded-circle header-profile-user" src="assets/images/users/avatar-7.jpg"
+                                alt="Header Avatar">
+                            <span class="d-none d-xl-inline-block ms-1">James</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-account-circle-outline font-size-16 align-middle me-1"></i>
+                                Profile</a>
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-wallet-outline font-size-16 align-middle me-1"></i> My Wallet</a>
+                            <a class="dropdown-item d-block" href="#"><span
+                                    class="badge badge-success float-end">11</span><i
+                                    class="mdi mdi-cog-outline font-size-16 align-middle me-1"></i> Settings</a>
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-lock-open-outline font-size-16 align-middle me-1"></i> Lock
+                                screen</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger" href="#"><i
+                                    class="mdi mdi-power font-size-16 align-middle me-1 text-danger"></i> Logout</a>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== Left Sidebar Start ========== -->
+        <div class="vertical-menu">
+
+            <div data-simplebar class="h-100">
+
+
+                <!-- <div class="user-sidebar text-center">
+                    <div class="dropdown">
+                        <div class="user-img">
+                            <img src="assets/images/users/avatar-7.jpg" alt="" class="rounded-circle">
+                            <span class="avatar-online bg-success"></span>
+                        </div>
+                        <div class="user-info">
+                            <h5 class="mt-3 font-size-16 text-white">James Raphael</h5>
+                            <span class="font-size-13 text-white-50">Administrator</span>
+                        </div>
+                    </div>
+                </div> -->
+
+
+
+                <!--- Sidemenu -->
+                <div id="sidebar-menu">
+                    <!-- Left Menu Start -->
+                    <ul class="metismenu list-unstyled" id="side-menu">
+                        <li class="menu-title"></li>
+
+                        <li>
+                            <a href="admin-index.html" class="waves-effect">
+                                <i class="dripicons-home"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                                <i class="dripicons-user"></i>
+                                <span>Employee</span>
+                            </a>
+                            <ul class="sub-menu" aria-expanded="false">
+                                <li><a href="admin-new-employee.html">Add New</a></li>
+                                <li><a href="admin-employee-list-migrant.html">Migrant Employees</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="admin-calendar.html" class=" waves-effect">
+                                <i class="dripicons-calendar"></i>
+                                <span>Calendar</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-migrant-reporting.html" class=" waves-effect">
+                                <i class="dripicons-to-do"></i>
+                                <span>Migrant Reporting</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-cos-apps.html" class=" waves-effect">
+                                <i class="dripicons-device-tablet"></i>
+                                <span>COS Apps</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-solicitor.html" class=" waves-effect">
+                                <i class="dripicons-microphone"></i>
+                                <span>Speak to solicitor</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.points.homeoffice.gov.uk/gui-sms-jsf/home/SMS-003-Home.faces"
+                                target="_blank" class=" waves-effect">
+                                <i class="dripicons-message"></i>
+                                <span>Access SMS</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.gov.uk/view-right-to-work" target="_blank" class=" waves-effect">
+                                <i class="dripicons-briefcase"></i>
+                                <span>Access Right to Work Check</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-settings.html" class=" waves-effect">
+                                <i class="dripicons-gear"></i>
+                                <span>Settings</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="support.html" class=" waves-effect">
+                                <i class="dripicons-headset"></i>
+                                <span>Support</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="guidance.html" class=" waves-effect">
+                                <i class="dripicons-question"></i>
+                                <span>Guidance</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <!-- Sidebar -->
+            </div>
+        </div>
+        <!-- Left Sidebar End -->
+
+        <!-- ============================================================== -->
+        <!-- Start right Content here -->
+        <!-- ============================================================== -->
+        <div class="main-content">
+
+            <div class="page-content">
+
+                <!-- start page title -->
+                <div class="page-title-box">
+                    <div class="container-fluid">
+                        <div class="row align-items-center">
+                            <div class="col-sm-12">
+                                <div class="page-title">
+                                    
+                                   
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end page title -->
+
+
+                <div class="container-fluid">
+
+                    <div class="page-content-wrapper">
+
+
+                        <div class="row justify-content-center m-auto">
+
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="faq-caution">
+                                        <h4>Guidance</h4>
+                                        <p>Following Guidance is not a substitute for legal advice. Always refer to the latest guidance on the GOV.UK
+                                            website. We recommend consulting an immigration solicitor for further help.
+                                            <br />Last updated based on guidance available as of June 2025
+                                        </p>
+                                    </div>
+
+                                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="flush-headingOne">
+                                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                                    data-bs-target="#flush-collapseOne" aria-expanded="true"
+                                                    aria-controls="flush-collapseOne">
+                                                    When you must report a sponsored employee on the Sponsor Management
+                                                    System?
+                                                </button>
+                                            </h2>
+                                            <div id="flush-collapseOne" class="accordion-collapse collapse "
+                                                aria-labelledby="flush-headingOne"
+                                                data-bs-parent="#accordionFlushExample">
+                                                <div class="accordion-body">
+                                                    <p class="mb-0">In compliance with UK Visa and immigration (UKVI)
+                                                        Sponsor Guidance
+                                                        regulations, employers are mandated to report specific changes
+                                                        and events
+                                                        concerning sponsored (or migrant) employees within 10 working
+                                                        days. This
+                                                        reporting requirement ensures accurate and timely updates to the
+                                                        Sponsor
+                                                        Management System regarding the status and activities of migrant
+                                                        employee
+                                                    </p>
+                                                    <br />
+                                                    <p class="subheading-faq"><b>When you must report?</b></p>
+
+                                                    <ul>
+                                                        <li><b>Failure to Start Employment:</b>&nbsp; If a sponsored
+                                                            employee does not
+                                                            commence their job within 28 days of the expected start
+                                                            date, the SMS must
+                                                            be updated. This is crucial for tracking the actual
+                                                            employment status of
+                                                            sponsored employees.</li>
+                                                        <li><b>Extended Absences:</b>&nbsp;Any continuous absence
+                                                            exceeding 10
+                                                            consecutive working days must be reported to the SMS. This
+                                                            helps the UKVI
+                                                            monitor the sponsored employee’s engagement and adherence to
+                                                            sponsorship
+                                                            conditions.</li>
+                                                        <li><b>Changes in Employment Details:</b>&nbsp;Significant
+                                                            alterations to the
+                                                            sponsored employee’s employment terms require immediate
+                                                            notification. This
+                                                            includes:
+                                                            <ul>
+                                                                <li><b>Job Role:</b>&nbsp;Changes in the official job
+                                                                    title or core
+                                                                    responsibilities.</li>
+                                                                <li><b>Duties:</b> &nbsp;Modifications to the specific
+                                                                    tasks and
+                                                                    functions performed by the worker.</li>
+                                                                <li><b>Location:</b>&nbsp;Any change in the primary work
+                                                                    address.</li>
+                                                                <li><b>Salary:</b>&nbsp;Adjustments to the worker's
+                                                                    remuneration.</li>
+                                                            </ul>
+                                                        </li>
+                                                        <li><b>Termination of Sponsorship:</b>&nbsp;Should the employer
+                                                            decide to
+                                                            terminate the sponsorship of a worker, or if the employee
+                                                            resigns, this must
+                                                            be reported promptly. This action signifies the end of the
+                                                            employer's
+                                                            responsibility for the worker under the sponsorship
+                                                            agreement.</li>
+                                                    </ul>
+
+                                                    <br />
+                                                    <p class="subheading-faq"><b>Documentation and
+                                                            Cross-referencing:</b></p>
+                                                    <p>All reports submitted to the SMS must be meticulously logged and
+                                                        cross-referenced
+                                                        by adding the Reporting activity in your <a
+                                                            href="https://irshr.co.uk/">IRS
+                                                            HR.</a> This internal documentation is vital for maintaining
+                                                        a comprehensive
+                                                        audit trail and ensuring consistency. This cross-referencing
+                                                        process allows for
+                                                        a holistic view of the worker's journey and ensures that all
+                                                        information
+                                                        provided to the UKVI is accurate and consistent with internal
+                                                        records of their
+                                                        activities. This diligent record-keeping is essential for
+                                                        compliance and
+                                                        potential compliance audits.</p>
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="flush-headingTwo">
+                                                <button class="accordion-button collapsed" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo"
+                                                    aria-expanded="false" aria-controls="flush-collapseTwo">
+                                                    What you must do when a sponsored employee resigns?
+                                                </button>
+                                            </h2>
+                                            <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                                                aria-labelledby="flush-headingTwo"
+                                                data-bs-parent="#accordionFlushExample">
+                                                <div class="accordion-body">
+                                                    <p>Upon the cessation of employment for a sponsored employee,
+                                                        whether due to
+                                                        resignation or termination, it is imperative for the Human
+                                                        Resources department
+                                                        to adhere to a structured procedure. This protocol ensures
+                                                        compliance with
+                                                        immigration regulations, mitigates potential organisational
+                                                        liabilities, and
+                                                        facilitates a smooth transition for all parties involved.</p>
+                                                    <p class="subheading-faq"><b>What you must do?</b></p>
+                                                    <p>Here’s the Step-by-step guide for you to follow</p>
+
+                                                    <ul class="number-ul">
+                                                        <li><b class="step-heading">Initial Procedures and Departure
+                                                                Confirmation</b>
+                                                            <ul>
+                                                                <li><b>Formal Acknowledgment of Departure: </b><br />The
+                                                                    employee's
+                                                                    resignation or termination, including their final
+                                                                    day of employment,
+                                                                    must be formally acknowledged and documented.</li>
+                                                                <br />
+                                                                <li><b>Exit Interview Conduct:</b> <br />A comprehensive
+                                                                    exit interview
+                                                                    should be conducted with the departing employee.
+                                                                    This provides an
+                                                                    opportunity to gather feedback for organisational
+                                                                    improvement and
+                                                                    address any outstanding inquiries. The exit
+                                                                    interview form must be
+                                                                    completed and signed meticulously.</li>
+                                                            </ul>
+                                                            <br />
+                                                        </li>
+                                                        <li><b class="step-heading">Asset Retrieval and Financial
+                                                                Settlement</b>
+                                                            <ul>
+                                                                <li><b>Company Property Reclamation: </b><br />All
+                                                                    company property,
+                                                                    including but not limited to laptops, mobile phones,
+                                                                    access cards,
+                                                                    uniforms, and confidential documents or equipment,
+                                                                    must be
+                                                                    systematically retrieved from the employee. A
+                                                                    checklist should be
+                                                                    utilized to ensure no items are overlooked.</li>
+                                                                <br />
+                                                                <li><b>Final Compensation Calculation:</b> <br /> The
+                                                                    employee's final
+                                                                    compensation, encompassing outstanding wages,
+                                                                    accrued but unused
+                                                                    holiday pay, and any other agreed-upon payments,
+                                                                    must be accurately
+                                                                    calculated and disbursed in strict adherence to all
+                                                                    applicable
+                                                                    employment laws.</li>
+                                                            </ul>
+                                                            <br />
+                                                        </li>
+                                                        <li><b class="step-heading">Home Office Notification:
+                                                                Immigration
+                                                                Obligations</b>
+                                                            <ul>
+                                                                <li><b>Sponsor Licence Reporting (Mandatory):
+                                                                    </b><br />You must notify
+                                                                    the UKVI (the Home Office) via the Sponsor
+                                                                    Management System (SMS)
+                                                                    within 10 working days of the sponsored employee's
+                                                                    last day of
+                                                                    employment. This notification formally concludes the
+                                                                    sponsorship,
+                                                                    initiating the process of visa curtailment. Failure
+                                                                    to meet this
+                                                                    deadline may result in penalties.</li>
+                                                                <br />
+                                                                <li><b>Confirmation for the Employee:</b> <br />A formal
+                                                                    letter
+                                                                    confirming the cessation of employment must be
+                                                                    provided to the
+                                                                    departing employee. This document should explicitly
+                                                                    state their last
+                                                                    day of employment, detail the implications for their
+                                                                    visa status
+                                                                    (e.g., visa curtailment and the requirement to
+                                                                    depart the UK or
+                                                                    transition to an alternative visa category), and
+                                                                    outline any
+                                                                    necessary steps regarding their immigration status.
+                                                                    It is advisable
+                                                                    to recommend that the employee seek independent
+                                                                    immigration advice.
+                                                                </li>
+                                                            </ul>
+                                                            <br />
+                                                        </li>
+                                                        <li><b class="step-heading">Internal Record Management</b>
+                                                            <ul>
+                                                                <li><b>Visa Curtailment Date Recording: </b><br />The
+                                                                    visa curtailment
+                                                                    date must be formally recorded within your IRS HR
+                                                                    (add hyperlink) to
+                                                                    maintain accurate tracking of the employee's
+                                                                    immigration status and
+                                                                    departmental actions.</li>
+                                                                <br />
+                                                                <li><b>Right to Work Expiry Update: </b> <br />The IRS
+                                                                    HR system must be
+                                                                    updated to reflect the expiry of the sponsored
+                                                                    employee's right to
+                                                                    work in the UK. This is crucial for ongoing
+                                                                    compliance and the
+                                                                    prevention of future complications.</li>
+                                                                <br />
+                                                                <li><b>Document Archiving: </b> <br />All documentation
+                                                                    pertaining to
+                                                                    the employee's resignation or termination must be
+                                                                    meticulously filed
+                                                                    in the employee folder within your IRS HR. This
+                                                                    includes the
+                                                                    completed Exit Interview form, copies of all
+                                                                    correspondence, records
+                                                                    of company property recovered, final pay
+                                                                    calculations, and,
+                                                                    critically, proof of Home Office notification via
+                                                                    the SMS.
+                                                                    Comprehensive record-keeping is essential for audit
+                                                                    purposes and
+                                                                    demonstrates adherence to regulatory requirements.
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                    </ul>
+                                                    <p>Adherence to this detailed protocol enables you to effectively
+                                                        manage the
+                                                        departure of sponsored employees, safeguard the organization's
+                                                        sponsor licence,
+                                                        and ensure continuous compliance with the UK's intricate
+                                                        immigration
+                                                        legislation.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="flush-headingThree">
+                                                <button class="accordion-button collapsed" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#flush-collapseThree"
+                                                    aria-expanded="false" aria-controls="flush-collapseThree">
+                                                    What you must do when your organisation’s address changes?
+                                                </button>
+                                            </h2>
+                                            <div id="flush-collapseThree" class="accordion-collapse collapse"
+                                                aria-labelledby="flush-headingThree"
+                                                data-bs-parent="#accordionFlushExample">
+                                                <div class="accordion-body">
+
+                                                    <!-- Intro Paragraph -->
+                                                    <p class="subheading-faq">
+                                                        <b>Updating Your Sponsor Licence: A Detailed Procedure for the
+                                                            Sponsor Management System (SMS)</b>
+                                                    </p>
+                                                    <p>
+                                                        As a sponsor licence holder, an organisation is legally bound to
+                                                        report any significant alterations,
+                                                        including a change of address, to the Home Office. This must be
+                                                        accomplished within 10 working days of the relocation.
+                                                        The primary mechanism for this is the Sponsor Management System
+                                                        (SMS).
+                                                    </p>
+
+                                                    <!-- Subheading -->
+                                                    <p>Presented hereunder is a detailed procedural guide for a Level 1
+                                                        User to report a change of address within the SMS, based on
+                                                        official government guidance:</p>
+
+                                                    <!-- Numbered Steps -->
+                                                    <ul class="number-ul">
+                                                        <li><b>Accessing the Sponsor Management System (SMS)</b>
+                                                            <ul>
+                                                                <li>Access the SMS utilising the unique User ID and
+                                                                    password. Only a Level 1 User possesses the
+                                                                    requisite permissions to report modifications to the
+                                                                    organisation's particulars.</li>
+                                                            </ul>
+                                                        </li>
+                                                        <br />
+                                                        <li><b>Navigating to 'Request changes to licence details'</b>
+                                                            <ul>
+                                                                <li>From the <i>Licence summary, applications and
+                                                                        services</i> screen, which typically serves as
+                                                                    the homepage post-login, locate and select the
+                                                                    option for <i>Request changes to licence
+                                                                        details</i>.</li>
+                                                            </ul>
+                                                        </li>
+                                                        <br />
+                                                        <li><b>Selecting 'Amend your organisation details'</b>
+                                                            <ul>
+                                                                <li>On the <i>Request changes to licence details</i>
+                                                                    screen, choose the option to <i>Amend your
+                                                                        organisation details</i> to proceed.</li>
+                                                            </ul>
+                                                        </li>
+                                                        <br />
+                                                        <li><b>Updating the Address and Providing a Justification for
+                                                                the change</b>
+                                                            <ul>
+                                                                <li>A screen will be presented for updating the
+                                                                    organisation's details. Accurately and meticulously
+                                                                    enter the new address in the designated fields. This
+                                                                    will encompass the building name/number, street,
+                                                                    town/city, county, and postcode.</li>
+                                                                <li>A justification for the change must also be
+                                                                    furnished in the provided text box.</li>
+                                                            </ul>
+                                                        </li>
+                                                        <br />
+                                                        <li><b>Completing the Declaration</b>
+                                                            <ul>
+                                                                <li>The <i>Request change of circumstances
+                                                                        declaration</i> screen will be displayed. Here,
+                                                                    the date, your name, and your position within the
+                                                                    organisation must be entered.</li>
+                                                                <li>The declaration box must be ticked to affirm the
+                                                                    veracity and accuracy of the information provided.
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                        <br />
+                                                        <li><b>Submitting the Change</b>
+                                                            <ul>
+                                                                <li>Upon completion of the declaration, select 'Submit'
+                                                                    to transmit the request to the Home Office.</li>
+                                                            </ul>
+                                                        </li>
+                                                        <br />
+                                                        <li><b>Verifying the Status of Your Request</b>
+                                                            <ul>
+                                                                <li>Following submission, a <i>Submission successful</i>
+                                                                    screen will be displayed. To ascertain if the change
+                                                                    has been applied instantaneously, the <i>View recent
+                                                                        and outstanding change requests</i>screen should
+                                                                    be consulted.</li>
+                                                                <li>You may have to print the submission sheet and send
+                                                                    the supporting evidence to the Home Office</li>
+                                                                <li>If the request has been automatically applied, its
+                                                                    status will indicate 'Accepted'. Should the status
+                                                                    be 'Pending', the change has not been automatically
+                                                                    applied and will necessitate further processing by
+                                                                    the Home Office</li>
+                                                            </ul>
+                                                        </li>
+                                                    </ul>
+
+                                                    <!-- Closing Section -->
+                                                    <p class="subheading-faq"><b>Processing Times and Priority
+                                                            Service</b></p>
+                                                    <p>
+                                                        Subsequent to the submission of a change of address request, and
+                                                        sending the submission sheet alongwith the supporting evidence
+                                                        to the Home Office, the Home Office will undertake its
+                                                        processing.
+                                                    </p>
+
+                                                    <!-- Documentation & Cross-referencing -->
+                                                    <p class="subheading-faq"><b>Documentation and
+                                                            Cross-referencing:</b></p>
+                                                    <p>
+                                                        All reports submitted to the SMS must be meticulously logged and
+                                                        cross-referenced by adding the Reporting activity
+                                                        in your <a href="https://irshr.co.uk/" target="_blank">IRS
+                                                            HR</a>. This internal documentation is vital for maintaining
+                                                        a comprehensive audit trail and ensuring consistency. This
+                                                        cross-referencing process allows for a holistic view of the
+                                                        worker's journey and ensures that all information provided to
+                                                        the UKVI is accurate and consistent with internal records of
+                                                        their activities. This diligent record-keeping is essential for
+                                                        compliance and potential compliance audits.
+                                                    </p>
+
+                                                    <p>
+                                                        Along with addressing the specific requirements pertaining to
+                                                        the sponsor licence, an organisation must apprise other
+                                                        pertinent UK government agencies of its change of address. These
+                                                        constitute distinct legal obligations separate from sponsorship
+                                                        duties.
+                                                    </p>
+                                                    <ul>
+                                                        <li><b>Companies House:</b> In the case of a limited company,
+                                                            notification of the new registered office address must be
+                                                            conveyed to Companies House. This is a statutory requirement
+                                                            and can be fulfilled online. The address change is
+                                                            officially recognised solely upon its registration with
+                                                            Companies House.</li>
+                                                        <li><b>HM Revenue and Customs (HMRC):</b> It is obligatory to
+                                                            update the organisation's address with HMRC for all relevant
+                                                            taxation purposes, including Corporation Tax, PAYE (for
+                                                            employers), and VAT. This process is typically conducted
+                                                            through the organisation's online government gateway
+                                                            account.</li>
+                                                    </ul>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="headingWorkAddress">
+                                                <button class="accordion-button collapsed" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#collapseWorkAddress"
+                                                    aria-expanded="false" aria-controls="collapseWorkAddress">
+                                                    What you must do when one of your sponsored employees starts working
+                                                    at a new work address changes?
+                                                </button>
+                                            </h2>
+                                            <div id="collapseWorkAddress" class="accordion-collapse collapse"
+                                                aria-labelledby="headingWorkAddress"
+                                                data-bs-parent="#accordionFlushExample">
+                                                <div class="accordion-body">
+                                                    <p>When a sponsored employee's primary work location changes to your
+                                                        organisation's new address, you have a legal duty to report this
+                                                        to the Home Office. This is a crucial aspect of your sponsor
+                                                        duties, and failure to do so within the specified timeframe can
+                                                        lead to serious consequences, including the revocation of your
+                                                        sponsor licence.
+                                                        <br /><br />This guide provides a detailed, step-by-step process
+                                                        for updating a sponsored employee's work address within the
+                                                        Sponsor Management System (SMS), referencing the official
+                                                        government guidance.
+                                                    </p>
+
+                                                    <br />
+                                                    <h5 class="subheading-faq">The Importance of Reporting a Change in
+                                                        Work Location</h5>
+                                                    <p>Any significant change to a sponsored worker's employment,
+                                                        including a change in their normal work location, must be
+                                                        reported to the Home Office. This is because the Certificate of
+                                                        Sponsorship (CoS) assigned to the employee is linked to a
+                                                        specific job role and work location. A change of address is
+                                                        considered a material change that must be recorded.</p>
+                                                    <p><strong>Timeframe for Reporting:</strong> You must report the
+                                                        change in the employee's work address via the SMS within 10
+                                                        working days of the change taking effect.</p>
+
+                                                    <br />
+                                                    <h5 class="subheading-faq">Step-by-Step Guide to Updating a
+                                                        Sponsored Employee's Work Address in the SMS</h5>
+                                                    <p>The following instructions will guide a Level 1 or Level 2 User
+                                                        through the process of reporting a change in a sponsored
+                                                        employee's work address using the 'Report migrant activity'
+                                                        function in the SMS.</p>
+
+                                                    <p><strong>Step 1:</strong> Log in to the Sponsor Management System
+                                                        (SMS)<br>
+                                                    <ul>
+                                                        <li>Access the SMS portal using your unique User ID and
+                                                            password.</li>
+                                                    </ul>
+                                                    </p>
+
+                                                    <p><strong>Step 2:</strong> Navigate to 'Sponsorship Duties'<br>
+                                                    <ul>
+                                                        <li>From the ‘Licence summary, applications and services’
+                                                            homepage, select the ‘Workers’ tab.</li>
+                                                        <li>From the list of options that appears, choose ‘Sponsorship
+                                                            duties’.</li>
+                                                    </ul>
+                                                    </p>
+
+                                                    <p><strong>Step 3:</strong> Select 'Report Migrant Activity'<br>
+                                                    <ul>
+                                                        <li>Within the 'Sponsorship duties' section, you will find
+                                                            several options. Click on ‘Report migrant activity’.</li>
+                                                    </ul>
+                                                    </p>
+
+                                                    <p><strong>Step 4:</strong> Search for the Sponsored Employee's
+                                                        Certificate of Sponsorship (CoS)<br>
+                                                    <ul>
+                                                        <li>The ‘Report migrant activity – CoS search’ screen will
+                                                            appear. You will need to enter search parameters to find the
+                                                            specific CoS for the employee whose address has changed.
+                                                        </li>
+                                                        <li>You can search using the employee's CoS number, personal
+                                                            details (such as their name and date of birth), or passport
+                                                            number.</li>
+                                                        <li>It is advisable to use the unique CoS number for the most
+                                                            accurate search. Once you have entered the details, click
+                                                            ‘Next’.</li>
+                                                    </ul>
+                                                    </p>
+
+                                                    <p><strong>Step 5:</strong> Select the Correct CoS<br>
+                                                    <ul>
+                                                        <li>The search results will display the CoS that matches your
+                                                            search criteria. Carefully verify that you have selected the
+                                                            correct employee and their most recent CoS.</li>
+                                                        <li>Once you have confirmed you have the correct CoS, select it
+                                                            and click ‘Next’.</li>
+                                                    </ul>
+                                                    </p>
+
+                                                    <p><strong>Step 6:</strong> Report the Change of Address<br>
+                                                    <ul>
+                                                        <li>You will now be on a screen where you can report a change in
+                                                            the sponsored employee's circumstances.</li>
+                                                        <li>You will typically be presented with a drop-down menu of
+                                                            options under a heading such as 'Activity type'.</li>
+                                                        <li>From this menu, select the option that relates to a change
+                                                            in the sponsored worker's circumstances. This may be worded
+                                                            as "Change of employment circumstances" or a similar phrase.
+                                                        </li>
+                                                        <li>A text box will then become available for you to provide
+                                                            details of the change. In this box, you must clearly state
+                                                            that the employee's primary work location has changed and
+                                                            provide the full new work address. For example: "This
+                                                            sponsored worker's primary work location has changed to
+                                                            [Your New Full Address] with effect from [Date of Change]."
+                                                        </li>
+                                                        <li>It is crucial to be precise and provide all the necessary
+                                                            information.</li>
+                                                    </ul>
+                                                    </p>
+
+                                                    <p><strong>Step 7:</strong> Submit the Report<br>
+                                                    <ul>
+                                                        <li>After you have entered the details of the new work address,
+                                                            review the information for accuracy.</li>
+                                                        <li>Once you are satisfied, submit the report. You should see a
+                                                            confirmation screen indicating that the activity has been
+                                                            reported successfully.</li>
+                                                    </ul>
+                                                    </p>
+                                                    <br />
+                                                    <h5 class="subheading-faq">Record Keeping and Compliance</h5>
+                                                    <p>After you have submitted the change through the SMS, it is good
+                                                        practice to take a screenshot of the confirmation and keep a
+                                                        record of the date and time of the report for your IRS HR
+                                                        folder.</p>
+
+                                                    <p>All reports submitted to the SMS must be meticulously logged and
+                                                        cross-referenced by adding the Reporting activity in your <a
+                                                            href="https://irshr.co.uk/" target="_blank">IRS HR</a>. This
+                                                        internal documentation is vital for maintaining a comprehensive
+                                                        audit trail and ensuring consistency. This cross-referencing
+                                                        process allows for a holistic view of the worker's journey and
+                                                        ensures that all information provided to the UKVI is accurate
+                                                        and consistent with internal records of their activities. This
+                                                        diligent record-keeping is essential for compliance and
+                                                        potential compliance audits.</p>
+
+                                                    <p>By following these steps promptly, you will ensure that you
+                                                        remain compliant with your sponsor duties and maintain the
+                                                        integrity of your sponsor licence.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="flush-headingFive">
+                                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+                                                What you must do when you replace your Authorising Officer or Key Contact?
+                                                </button>
+                                            </h2>
+                                            <div id="flush-collapseFive" class="accordion-collapse collapse"
+                                                aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample">
+                                                <div class="accordion-body">
+
+                                                <p>You must report any change to your Authorising Officer or Key Contact. Failure to have a suitable and eligible Authorising Officer in place, or a failure to report the change, will normally result in your licence being revoked. While most organisational changes must be reported within 20 working days, replacing an Authorising Officer or Key Contact is an exception and should be done promptly to ensure compliance.
+                                                The standard method for reporting this change is through the Sponsorship Management System (SMS).</p>
+
+                                                <ul>
+                                                    <li><b>Who can report the change:</b> An existing Level 1 User must log into the SMS to make the report.</li>
+                                                    <li><b>How to report in SMS:</b> The Level 1 User must use the 'request changes to licence details' or 'Manage Level 1 and 2 users' functions within the SMS to replace the Authorising Officer or Key Contact.</li>
+                                                    <li><b>Information to provide:</b> You will need to provide the personal and contact details for the new appointee. The contact address for any Key Personnel must be your main business address or that of a branch included on your licence. All email addresses must be secure, personal to, and only accessible by the named individual. The new appointee must meet all the suitability and eligibility requirements for the role as outlined in the guidance.</li>
+                                                </ul>
+
+                                                <p><b>Post-Request Submission:</b></p>
+                                                <ul>
+                                                    <li>After you submit the request in the SMS, a submission sheet will be produced as a PDF document.</li>
+                                                    <li>You must send the signed submission sheet, along with any other required supporting documents, with your request.</li>
+                                                    <li>This documentation must be sent to the Home Office within 5 working days of making the request on the SMS. Failure to send the information by the deadline will lead to the refusal of your request and may result in your licence being revoked.</li>
+                                                </ul>
+
+                                                <p><b>Automatic Updates</b></p>
+                                                <p>In certain circumstances, the change will automatically update in your SMS account once reported. The conditions for an automatic update are that:</p>
+                                                <ul>
+                                                    <li>Your licence is fully active.</li>
+                                                    <li>Your licence has an A-rating.</li>
+                                                    <li>The postcode of the address for the new Authorising Officer or Key Contact matches the postcode of your main organisation or head office.</li>
+                                                </ul>
+                                                <p>Even if the change is updated automatically, you are still required to send the signed submission sheet and any other necessary documents to validate the request. The Home Office will still conduct its standard checks on the new personnel and will contact you if there are any concerns.</p>
+
+                                                <p><b>Documentation and Cross-referencing:</b></p>
+                                                <p>All reports submitted to the SMS must be meticulously logged and cross-referenced by adding the Reporting activity in your <a href="https://irshr.co.uk/" target="_blank">IRS
+                                                            HR</a>. This internal documentation is vital for maintaining a comprehensive audit trail and ensuring consistency. This cross-referencing process allows for a holistic view of the worker's journey and ensures that all information provided to the UKVI is accurate and consistent with internal records of their activities. This diligent record-keeping is essential for compliance and potential compliance audits.</p>
+
+                                                <p><b>Exception: When You Cannot Use the SMS</b></p>
+                                                <p>You cannot use the SMS to report the change if you have no Level 1 User with access to the system (for example, if your only Level 1 User has left the organisation). In this specific situation, you must:</p>
+                                                <ul>
+                                                    <li>Fill in a 'change of circumstances form' to appoint a new Level 1 User or to replace an Authorising Officer who will also be the sole Level 1 User.</li>
+                                                    <li>If the new Authorising Officer will also be the sole Level 1 User, they must write 'In Administration' or 'In administrative receivership' (as appropriate) across the top of the form if the organisation is in administration. Once approved, they can then appoint themselves as the new Authorising Officer using the SMS.</li>
+                                                </ul>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="flush-headingSix">
+                                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                                data-bs-target="#flush-collapseSix" aria-expanded="false" aria-controls="flush-collapseSix">
+                                                What you must do when you make changes to your organisational structure, such as adding new branches?
+                                                </button>
+                                            </h2>
+                                            <div id="flush-collapseSix" class="accordion-collapse collapse"
+                                                aria-labelledby="flush-headingSix" data-bs-parent="#accordionFlushExample">
+                                                <div class="accordion-body">
+
+                                                <p><b>Reporting New Branches or Sites: A Step-by-Step Guide</b></p>
+                                                <p>As a licensed sponsor, you have a duty to report significant changes to your organisation's structure. This includes adding new UK-based branches, sites, offices, or campuses where sponsored workers will be employed. This report must be made via the Sponsorship Management System (SMS) within 20 working days of the change.</p>
+
+                                                <p><b>Step 1: Pre-Reporting Checks – Eligibility of the New Branch</b></p>
+                                                <p>Before you begin the reporting process in the SMS, you must first ensure that the branch you intend to add is eligible. The Home Office will not allow you to add a branch to your sponsor licence if the branch:</p>
+                                                <ul>
+                                                    <li>Already holds its own sponsor licence and that licence has been downgraded to a B-rating or is currently suspended.</li>
+                                                    <li>Previously held a sponsor licence that was revoked within the last 12 months (or the last 24 months if it has had a licence revoked on more than one occasion).</li>
+                                                    <li>Is unable to offer a genuine vacancy that meets the suitability criteria for the route on which you are licensed.</li>
+                                                </ul>
+                                                <p>You must also be prepared to provide evidence that the new branch is linked to your head office by common ownership or control.</p>
+
+                                                <p><b>Step 2: Initiating the Report in the Sponsorship Management System (SMS)</b></p>
+                                                <p>The report must be made by an authorised user on your licence.</p>
+                                                <ul>
+                                                    <li><b>Who Reports:</b> A Level 1 User must log into your SMS account to report the change.</li>
+                                                    <li><b>How to Report:</b>
+                                                    <ol>
+                                                        <li>Log in to the SMS using your Level 1 User credentials.</li>
+                                                        <li>From the ‘Licence summary, applications and services’ screen, navigate to the function for reporting changes to your organisation. This is typically labelled 'request changes to licence details'.</li>
+                                                        <li>Select the option to amend your organisation's details or report changes to your structure.</li>
+                                                    </ol>
+                                                    </li>
+                                                </ul>
+
+                                                <p><b>Step 3: Providing Details of the New Branch</b></p>
+                                                <p>Within the SMS, you will be required to provide specific information about the new branch or site. You must accurately report:</p>
+                                                <ul>
+                                                    <li>The full address of the new branch, including the postcode.</li>
+                                                    <li>The name under which the new branch operates, if different from the main organisation.</li>
+                                                    <li>Confirmation of the relationship between the head office and the new branch (e.g., subsidiary, part of the same legal entity).</li>
+                                                    <li>If you are licensed on the Global Business Mobility routes, you must also register details of any new linked overseas businesses from which workers will be assigned.</li>
+                                                </ul>
+
+                                                <p><b>Step 4: Submitting Supporting Evidence</b></p>
+                                                <p>After you have reported the change in the SMS, the Home Office may require you to provide documents to verify the new structure.</p>
+                                                <ul>
+                                                    <li><b>What to Provide:</b> Be prepared to submit evidence that demonstrates the new branch is linked to your main licensed entity through common ownership or control. The specific documents required will depend on your organisation's structure but could include updated company structure charts, financial reports, or official registration documents.</li>
+                                                    <li><b>How to Submit:</b> The SMS will generate a submission sheet if documents are required. You must send any requested documents to the Home Office email address provided on the submission sheet.</li>
+                                                    <li><b>Deadline:</b> You must send any requested supporting documents within 5 working days. Failure to do so will result in your request being refused and could lead to compliance action against your licence.</li>
+                                                </ul>
+
+                                                <p><b>Step 5: Home Office Assessment and Decision</b></p>
+                                                <p>Once you have submitted the report and any required evidence, your request will be reviewed.</p>
+                                                <ul>
+                                                    <li>A UKVI caseworker will assess the information to confirm the new branch is a legitimate part of your organisation and meets all necessary requirements.</li>
+                                                    <li>The caseworker will verify the link of common ownership or control.</li>
+                                                    <li>You will be notified in writing of the decision. If the request is approved, the new branch will be officially added to your licence, and you can begin sponsoring workers to be employed at that location.</li>
+                                                </ul>
+                                                <p>By following these steps carefully and within the required timeframes, you can ensure your sponsor licence remains compliant and accurately reflects your organisation's structure.</p>
+
+                                                <p><b>Documentation and Cross-referencing:</b></p>
+                                                <p>All reports submitted to the SMS must be meticulously logged and cross-referenced by adding the Reporting activity in your <a href="https://irshr.co.uk/" target="_blank">IRS HR</a>. This internal documentation is vital for maintaining a comprehensive audit trail and ensuring consistency. This cross-referencing process allows for a holistic view of the worker's journey and ensures that all information provided to the UKVI is accurate and consistent with internal records of their activities. This diligent record-keeping is essential for compliance and potential compliance audits.</p>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header" id="headingSeven">
+                                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                                                What you must do when your organisation's size changes (for example, from a small to a large sponsor)?
+                                                </button>
+                                            </h2>
+                                            <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#accordionExample">
+                                                <div class="accordion-body">
+                                                <p><strong>Reporting a Change in Your Organisation's Size: A Step-by-Step Guide</strong></p>
+                                                <p>It is a mandatory sponsor duty to report a change in your organisation's size. This is critical because your size classification ('small' or 'large') directly impacts the fees you pay for key sponsorship activities, most notably the Immigration Skills Charge and certain application fees. You must report this change within 20 working days of it occurring.</p>
+                                                
+                                                <p><strong>Step 1: Determine if Your Organisation's Size Has Changed</strong></p>
+                                                <p>First, you must confirm that your status has officially changed. According to the Home Office guidance, you are classified as a 'small' sponsor if you meet one of the following criteria:</p>
+                                                <ul>
+                                                    <li>You are subject to the small companies regime as set out in section 381 of the Companies Act 2006.</li>
+                                                    <li>You are a registered charity.</li>
+                                                    <li>You are a person (who is not a company) and you employ fewer than 50 people.</li>
+                                                </ul>
+                                                <p>If your organisation previously met one of these criteria but now does not (for example, your employee count has grown to 50 or more, or your turnover/balance sheet total now exceeds the small companies regime threshold), you are now classified as a 'large' sponsor and must report this change.</p>
+                                                <p>Conversely, if you were previously a large sponsor but now meet the criteria for a small one, you should also report this to benefit from lower fees.</p>
+
+                                                <p><strong>Step 2: The Responsible Person for Reporting</strong></p>
+                                                <p>Only an authorised user with the correct permissions can make this change.</p>
+                                                <ul>
+                                                    <li><strong>Who Reports:</strong> A Level 1 User on your sponsor licence must be the one to log into the Sponsorship Management System (SMS) and report the change.</li>
+                                                </ul>
+
+                                                <p><strong>Step 3: Access the Sponsorship Management System (SMS)</strong></p>
+                                                <p>The Level 1 User must log in to the portal to begin the process.</p>
+                                                <ol>
+                                                    <li>Navigate to the SMS login page on the Home Office website.</li>
+                                                    <li>The Level 1 User must enter their unique User ID and password to access the system.</li>
+                                                </ol>
+
+                                                <p><strong>Step 4: Report the Change of Size within the SMS</strong></p>
+                                                <p>Once logged in, you will need to navigate to the correct section to report the change.</p>
+                                                <ol>
+                                                    <li>From the main ‘Licence summary, applications and services’ screen, locate and select the function for reporting changes. This is typically labelled 'request changes to licence details'.</li>
+                                                    <li>Within this section, find and select the option to 'amend your organisation details' or a similarly worded function that allows you to report on your organisation's circumstances.</li>
+                                                    <li>You will be presented with a form or a series of options. You must select the option that relates to a change in your organisation's size or charitable status.</li>
+                                                    <li>Clearly indicate the new status of your organisation (i.e., that you are now a 'large' sponsor).</li>
+                                                </ol>
+
+                                                <p><strong>Step 5: Provide Justification and Submit the Report</strong></p>
+                                                <ol>
+                                                    <li>In the relevant text box or field, provide a brief but clear reason for the change. For example: "As of [Date], our organisation's employee count has exceeded 49, and we now employ [Number] people. We are therefore reporting our change of status from a small sponsor to a large sponsor."</li>
+                                                    <li>Review all the information you have entered for accuracy.</li>
+                                                    <li>Complete the declaration and submit the request.</li>
+                                                </ol>
+
+                                                <p><strong>Step 6: Prepare and Submit Supporting Evidence (If Required)</strong></p>
+                                                <p>While the initial report is made via the SMS, the Home Office may require evidence to verify the change in your organisation's size.</p>
+                                                <ul>
+                                                    <li><strong>What Evidence to Prepare:</strong> You should be ready to provide documents that substantiate your new status. This could include:
+                                                    <ul>
+                                                        <li>Your most recent audited annual accounts.</li>
+                                                        <li>HMRC payroll records (such as an FPS or EPS submission) confirming the number of employees.</li>
+                                                    </ul>
+                                                    </li>
+                                                    <li><strong>How to Submit:</strong> If evidence is required, the SMS will likely generate a submission sheet. You must send the requested documents to the Home Office email address specified on that sheet.</li>
+                                                    <li><strong>Deadline:</strong> If the Home Office requests documents, you must send them within 5 working days. Failure to do so can result in the refusal of your request and may trigger further compliance action.</li>
+                                                </ul>
+
+                                                <p><strong>Step 7: Await Confirmation and Understand the Implications</strong></p>
+                                                <ul>
+                                                    <li>Your request will be reviewed by a UKVI caseworker.</li>
+                                                    <li>You will be notified once the change has been processed and your licence details have been updated.</li>
+                                                    <li>Crucially, once your status is updated to 'large', you will be required to pay the higher fees for all relevant future sponsorship activities. This most significantly impacts the Immigration Skills Charge, which is substantially higher for large sponsors. This new fee structure will apply from the date the change is accepted.</li>
+                                                </ul>
+
+                                                <p><strong>Documentation and Cross-referencing:</strong></p>
+                                                <p>All reports submitted to the SMS must be meticulously logged and cross-referenced by adding the Reporting activity in your <a href="https://irshr.co.uk/" target="_blank">IRS HR</a>. This internal documentation is vital for maintaining a comprehensive audit trail and ensuring consistency. This cross-referencing process allows for a holistic view of the worker's journey and ensures that all information provided to the UKVI is accurate and consistent with internal records of their activities. This diligent record-keeping is essential for compliance and potential compliance audits.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+<div class="accordion-item">
+  <h2 class="accordion-header" id="flush-headingEight">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+      data-bs-target="#flush-collapseEight" aria-expanded="false" aria-controls="flush-collapseEight">
+      What you must do when there is a change in your organisation's charitable status?
+    </button>
+  </h2>
+  <div id="flush-collapseEight" class="accordion-collapse collapse"
+    aria-labelledby="flush-headingEight" data-bs-parent="#accordionFlushExample">
+    <div class="accordion-body">
+
+      <p>Reporting a Change in Your Organisation's Charitable Status: A Step-by-Step Guide</p>
+
+      <p>It is a mandatory sponsor duty to report any change to your organisation's charitable status. This is a critical piece of information as it directly affects your classification as a 'small or charitable sponsor', which determines the fees you pay for your sponsor licence and the Immigration Skills Charge. You must report this change via the Sponsorship Management System (SMS) within 20 working days of the change occurring. This guidance covers both scenarios: gaining charitable status and losing charitable status.</p>
+
+      <p><b>Step 1: Confirm Your Organisation's Change in Status</b></p>
+      <ul>
+        <li><b>Gaining Charitable Status:</b> This means you have successfully registered as a charity with the relevant UK charity regulator (e.g., the Charity Commission for England and Wales, the Scottish Charity Regulator, or the Charity Commission for Northern Ireland). You should have a registered charity number as proof.</li>
+        <li><b>Losing Charitable Status:</b> This means you have been removed from the register of a UK charity regulator, or you no longer meet the definition of a charity for other reasons.</li>
+      </ul>
+
+      <p><b>Step 2: The Responsible Person for Reporting</b></p>
+      <ul>
+        <li><b>Who Reports:</b> A Level 1 User on your sponsor licence is responsible for logging into the Sponsorship Management System (SMS) to report the change.</li>
+      </ul>
+
+      <p><b>Step 3: Log in to the Sponsorship Management System (SMS)</b></p>
+      <ol>
+        <li>Navigate to the SMS login page on the Home Office website.</li>
+        <li>The Level 1 User must enter their unique User ID and password to access the system.</li>
+      </ol>
+
+      <p><b>Step 4: Report the Change of Charitable Status within the SMS</b></p>
+      <ol>
+        <li>From the main ‘Licence summary, applications and services’ screen, find and select the function for reporting organisational changes. This is typically labelled 'request changes to licence details'.</li>
+        <li>Within this section, you will need to select the option to 'amend your organisation details' or a similar function related to your organisation's circumstances.</li>
+        <li>Look for a specific option to report a change in your organisation size or charitable status.</li>
+        <li>You will be presented with a form or a series of questions. You must accurately update your status to reflect either that you have obtained charitable status or that you no longer hold charitable status.</li>
+      </ol>
+
+      <p><b>Step 5: Provide Details and Submit the Report</b></p>
+      <ol>
+        <li>In the relevant fields, provide the necessary information. If you have gained charitable status, you will likely need to enter your registered charity number.</li>
+        <li>Provide a brief explanation for the change in the text box provided. For example: "Our organisation was granted charitable status by the Charity Commission for England and Wales on [Date]. Our registered charity number is [Your Charity Number]."</li>
+        <li>Carefully review all the information you have entered to ensure it is correct.</li>
+        <li>Complete the final declaration and submit the request.</li>
+      </ol>
+
+      <p><b>Step 6: Prepare and Submit Supporting Evidence</b></p>
+      <ul>
+        <li><b>What Evidence to Provide:</b>
+          <ul>
+            <li>If Gaining Charitable Status: You will need to provide official proof of your registration with the relevant UK charity regulator. This is typically a registration certificate or an official letter confirming your status and registered charity number.</li>
+            <li>If Losing Charitable Status: You may be asked to provide correspondence from the charity regulator confirming your removal from the register.</li>
+          </ul>
+        </li>
+        <li><b>How to Submit:</b> The SMS will generate a submission sheet if documents are required. You must scan and email the required evidence to the Home Office email address provided on that sheet.</li>
+        <li><b>Deadline:</b> You must send any requested supporting documents within 5 working days of making the report in the SMS. Failure to provide the evidence will lead to the refusal of your request and could trigger further compliance action.</li>
+      </ul>
+
+      <p><b>Step 7: Await Confirmation and Understand the Implications</b></p>
+      <ul>
+        <li>You will be notified in writing once the change has been processed and your licence details are updated.</li>
+        <li><b>Implications of Gaining Charitable Status:</b> Once your status is updated, you will be classified as a 'small or charitable sponsor'. This means you will pay the lower fees for future sponsorship activities, including the Immigration Skills Charge.</li>
+        <li><b>Implications of Losing Charitable Status:</b> Once your status is updated, you will no longer be eligible for the lower fees. You will be required to pay the 'large' sponsor fees for all relevant future sponsorship activities from the date the change is accepted.</li>
+      </ul>
+
+      <p><b>Documentation and Cross-referencing:</b></p>
+      <p>All reports submitted to the SMS must be meticulously logged and cross-referenced by adding the Reporting activity in your <a href="https://irshr.co.uk/" target="_blank">IRS HR</a>. This internal documentation is vital for maintaining a comprehensive audit trail and ensuring consistency. This cross-referencing process allows for a holistic view of the worker's journey and ensures that all information provided to the UKVI is accurate and consistent with internal records of their activities. This diligent record-keeping is essential for compliance and potential compliance audits.</p>
+
+    </div>
+  </div>
+</div>
+
+<div class="accordion-item">
+  <h2 class="accordion-header" id="flush-headingNine">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+      data-bs-target="#flush-collapseNine" aria-expanded="false" aria-controls="flush-collapseNine">
+      What you must do when your organisation is involved in a merger or takeover?
+    </button>
+  </h2>
+  <div id="flush-collapseNine" class="accordion-collapse collapse"
+    aria-labelledby="flush-headingNine" data-bs-parent="#accordionFlushExample">
+    <div class="accordion-body">
+
+      <p>Reporting a Merger or Takeover or TUPE: A Step-by-Step Guide</p>
+
+      <p>When your organisation is involved in a merger or takeover, you must understand that your sponsor licence is not transferable. It is a critical sponsor duty to report any such change to the Home Office. The report must be submitted via the Sponsorship Management System (SMS) within 20 working days of the change taking place.</p>
+
+      <p>The specific actions you need to take depend on whether your organisation is the one being acquired or the one acquiring another business.</p>
+
+      <p><b>Scenario A: Your Organisation is Being Taken Over or Merged (The "Old Sponsor")</b></p>
+
+      <p>If your business (or part of it) is being sold, taken over, or merged into another organisation, and you currently sponsor workers, you must follow these steps.</p>
+
+      <p><b>Step 1: Report the Change via SMS</b></p>
+      <p>A Level User must log into your SMS account to report the change within 20 working days of the takeover or merger.</p>
+
+      <p><b>Step: Provide Details of Transferring Sponsored Workers</b></p>
+      <p>Your SMS report must include details of all sponsored workers who are moving to the new organisation as part of the change. This typically applies where employees are protected under the Transfer of Undertakings (Protection of Employment) Regulations 2006 ('TUPE') or similar protection.</p>
+
+      <p><b>Step 2: Report any Sponsored Workers NOT Transferring</b></p>
+      <ul>
+        <li>Use the 'Report migrant activity' function in the SMS for these workers.</li>
+        <li>Be aware that these workers' immigration permission will be cancelled as a result.</li>
+      </ul>
+
+      <p><b>Step 3: Confirm the Status of Your Sponsor Licence</b></p>
+      <ul>
+        <li>Complete Takeover/Merger: If your entire organisation has been acquired and you will no longer be sponsoring anyone, you should request that your licence is made 'dormant' or surrender it.</li>
+        <li>Partial Takeover/De-merger: If only part of your organisation has been sold and you will continue to employ other sponsored workers, you must report the change but retain your licence. You should also review and, if necessary, request to amend your Certificate of Sponsorship (CoS) allocation.</li>
+      </ul>
+
+      <p><b>Scenario B: Your Organisation is Taking Over or Merging with Another (The "New Sponsor")</b></p>
+
+      <p>If your business is acquiring, taking over, or merging with an organisation that sponsors workers, you must take the following steps to ensure you can legally continue to employ them.</p>
+
+      <p><b>Step 1: Apply for or Update Your Sponsor Licence</b></p>
+      <ul>
+        <li>If you DO NOT have a sponsor licence: You must apply for a new sponsor licence within 20 working days of the date the workers move to you. If you fail to make a valid application within this timeframe, or if your application is refused, the permission of the workers who moved to you will be cancelled.</li>
+        <li>If you already have a sponsor licence: You must report that you are accepting full sponsorship responsibility for the workers moving to you. This report must be made via your SMS account within 20 working days of the change.</li>
+      </ul>
+
+      <p><b>Step 2: Report Your Acceptance of Sponsorship Duties</b></p>
+      <p>Via your SMS account, you must provide details of all the sponsored workers for whom you have accepted full sponsorship responsibility. You must also provide any supporting evidence requested by the Home Office to validate the change.</p>
+
+      <p><b>Step 3: Manage Reporting for Transferred Workers</b></p>
+      <p>Because you did not assign the original CoS for the workers who have transferred to you, you will not have an SMS record for them. To meet your reporting duties for these workers (for example, to report an absence), you cannot use the standard 'Report migrant activity' function.</p>
+      <ul>
+        <li>Instead, you must email the Worker and Temporary Worker Reporting mailbox.</li>
+        <li>Your email must include:
+          <ul>
+            <li>The previous sponsor organisation's name</li>
+            <li>The previous sponsor's licence number, if you know it</li>
+            <li>The workers' details (name, CoS number etc.)</li>
+            <li>Details of the activity or change you are reporting</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p><b>Step 4: Request the Previous Sponsor's Licence is Made Dormant</b></p>
+      <p>If you have taken over the previous sponsor in its entirety, you must request that their sponsor licence is made 'dormant'. The Home Office may then grant you limited access to the previous sponsor's licence records to help you report on the workers who have transferred to you.</p>
+
+      <p><b>Documentation and Cross-referencing:</b></p>
+      <p>All reports submitted to the SMS must be meticulously logged and cross-referenced by adding the Reporting activity in your <a href="https://irshr.co.uk/" target="_blank">IRS HR</a>. This internal documentation is vital for maintaining a comprehensive audit trail and ensuring consistency. This cross-referencing process allows for a holistic view of the worker's journey and ensures that all information provided to the UKVI is accurate and consistent with internal records of their activities. This diligent record-keeping is essential for compliance and potential compliance audits.</p>
+
+      <p>Contact us to transfer your IRS HR to the new company by going to support.</p>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="accordion-item">
+  <h2 class="accordion-header" id="flush-headingTen">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+      data-bs-target="#flush-collapseTen" aria-expanded="false" aria-controls="flush-collapseTen">
+      What you must do when your organisation becomes insolvent?
+    </button>
+  </h2>
+  <div id="flush-collapseTen" class="accordion-collapse collapse"
+    aria-labelledby="flush-headingTen" data-bs-parent="#accordionFlushExample">
+    <div class="accordion-body">
+
+      <p>If your organisation enters an insolvency procedure, you have a mandatory duty to report this to the Home Office within 20 working days. The specific actions you must take and the impact on your sponsor licence depend entirely on the type of insolvency procedure.</p>
+
+      <p>Here is a detailed, step-by-step guide for each scenario.</p>
+
+      <p><b>Scenario 1: Your Organisation Enters Administration or Administrative Receivership</b></p>
+
+      <p>In this scenario, the business continues to operate while under the control of an insolvency practitioner. Your sponsor licence can be maintained if the correct steps are followed.</p>
+
+      <p><b>Step 1: Make Immediate Notifications</b></p>
+      <ul>
+        <li>Inform the administrator: You must tell the appointed administrator or administrative receiver that you are a licensed sponsor as soon as possible.</li>
+        <li>Inform the Home Office: You must report to the Home Office that you have gone into administration within 20 working days.</li>
+      </ul>
+
+      <p><b>Step 2: Appoint the Insolvency Practitioner as the New Authorising Officer</b></p>
+      <ul>
+        <li>Method A (If a Level 1 User remains): If the administrator is content for your existing Level 1 User to remain in their role, that Level 1 User can use the 'request changes to sponsor details' function within the SMS to replace the current AO with the administrator.</li>
+        <li>Method B (If no Level 1 User remains): If the administrator does not want the current Level 1 User to continue, they must first appoint themselves as the new Level 1 User. To do this, they must complete a 'change of circumstances form', writing "In Administration" across the top of the form for prioritisation. Once the Home Office approves this change, the administrator can then access the SMS to appoint themselves as the new Authorising Officer.</li>
+      </ul>
+
+      <p><b>Step 3: Manage the Licence Post-Administration</b></p>
+      <p>The ability to keep your sponsor licence after emerging from administration depends on whether the ownership of the business has changed. If there is a change of ownership, your licence will be revoked, and the new owners must apply for a new one.</p>
+
+      <p><b>Scenario 2: Your Organisation Enters a Company Voluntary Arrangement (CVA)</b></p>
+      <ul>
+        <li>Step 1: Report the CVA to the Home Office – You must tell the Home Office that you have entered into a CVA within 20 working days.</li>
+        <li>Step 2: Determine the Impact Based on Ownership
+          <ul>
+            <li>If there is a change of ownership: If the CVA results in your business being sold, the Home Office will treat this as a change of ownership and will revoke your sponsor licence. The new owner must apply for a new licence within 20 working days if they wish to continue employing any sponsored workers.</li>
+            <li>If there is no change of ownership: If the CVA is simply an agreement with your creditors and you retain ownership, you can continue to hold your sponsor licence.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p><b>Scenario 3: Your Organisation Enters Liquidation or Sequestration</b></p>
+      <ul>
+        <li>Step 1: Report the Liquidation to the Home Office – If you go into voluntary or compulsory liquidation, or if sequestration is awarded and you stop trading, you must inform the Home Office within 20 working days.</li>
+        <li>Step 2: How to Report When You Have No SMS Access – In this situation, you or the appointed insolvency practitioner may not be able to access the SMS. You must report the change by emailing the Sponsor Compliance Team directly.</li>
+        <li>Step 3: Licence Revocation – Once you have reported that you have entered liquidation and stopped trading, the Home Office will revoke your sponsor licence.</li>
+      </ul>
+
+      <p><b>Scenario 4: You Are a Sole Trader and Become Insolvent</b></p>
+      <ul>
+        <li>Step 1: Report an Individual Voluntary Arrangement (IVA) or Debt Arrangement Scheme (DAS)
+          <ul>
+            <li>You must report entering into an IVA or DAS via your SMS account within 20 working days.</li>
+            <li>If your business is sold: If the arrangement results in your business being sold, you must report this, and your licence will be revoked. The new owner must apply for their own licence.</li>
+            <li>If you remain the owner: If you remain the sole owner and continue to trade, you can keep your sponsor licence.</li>
+          </ul>
+        </li>
+        <li>Step 2: Report Bankruptcy or Sequestration
+          <ul>
+            <li>If a court issues a bankruptcy order against you or sequestration has been awarded, you must tell the Home Office within 20 working days.</li>
+            <li>You will not be able to use the SMS to do this.</li>
+            <li>You must email the Sponsor Compliance Team, telling them the date you finished trading.</li>
+            <li>The Home Office will then revoke your sponsor licence.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p><b>Documentation and Cross-referencing:</b></p>
+      <p>All reports submitted to the SMS must be meticulously logged and cross-referenced by adding the Reporting activity in your <a href="https://irshr.co.uk/" target="_blank">IRS HR</a>. This internal documentation is vital for maintaining a comprehensive audit trail and ensuring consistency. This cross-referencing process allows for a holistic view of the worker's journey and ensures that all information provided to the UKVI is accurate and consistent with internal records of their activities. This diligent record-keeping is essential for compliance and potential compliance audits.</p>
+
+      <p>Contact us to transfer your IRS HR to the new company or close by going to support.</p>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+                                        
+
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div> <!-- container-fluid -->
+            </div>
+            <!-- End Page-content -->
+
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-6">
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="text-sm-end d-none d-sm-block">
+                                <script>document.write(new Date().getFullYear())</script> © IRS Limited.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <!-- end main content-->
+
+    </div>
+    <!-- END layout-wrapper -->
+
+    <!-- Right Sidebar -->
+    <div class="right-bar">
+        <div data-simplebar class="h-100">
+            <div class="rightbar-title d-flex align-items-center px-3 py-4">
+
+                <h5 class="m-0 me-2">Settings</h5>
+
+                <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+                    <i class="mdi mdi-close noti-icon"></i>
+                </a>
+            </div>
+
+            <!-- Settings -->
+            <hr class="mt-0" />
+            <h6 class="text-center mb-0">Choose Layouts</h6>
+
+            <div class="p-4">
+                <div class="mb-2">
+                    <img src="assets/images/layouts/layout-1.jpg" class="img-fluid img-thumbnail" alt="layout-1">
+                </div>
+
+                <div class="form-check form-switch mb-3">
+                    <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+                    <label class="form-check-label" for="light-mode-switch">Light Mode</label>
+                </div>
+
+                <div class="mb-2">
+                    <img src="assets/images/layouts/layout-2.jpg" class="img-fluid img-thumbnail" alt="layout-2">
+                </div>
+                <div class="form-check form-switch mb-3">
+                    <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch"
+                        data-bsStyle="assets/css/bootstrap-dark.min.css" data-appStyle="assets/css/app-dark.min.css">
+                    <label class="form-check-label" for="dark-mode-switch">Dark Mode</label>
+                </div>
+
+                <div class="mb-2">
+                    <img src="assets/images/layouts/layout-3.jpg" class="img-fluid img-thumbnail" alt="layout-3">
+                </div>
+                <div class="form-check form-switch mb-5">
+                    <input class="form-check-input theme-choice" type="checkbox" id="rtl-mode-switch"
+                        data-appStyle="assets/css/app-rtl.min.css">
+                    <label class="form-check-label" for="rtl-mode-switch">RTL Mode</label>
+                </div>
+
+
+            </div>
+
+        </div> <!-- end slimscroll-menu-->
+    </div>
+    <!-- /Right-bar -->
+
+    <!-- Right bar overlay-->
+    <div class="rightbar-overlay"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/libs/jquery/jquery.min.js"></script>
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/metismenu/metisMenu.min.js"></script>
+    <script src="assets/libs/simplebar/simplebar.min.js"></script>
+    <script src="assets/libs/node-waves/waves.min.js"></script>
+
+    <!-- apexcharts -->
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+
+    <!-- Plugins js-->
+    <script src="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js"></script>
+    <script src="assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-world-mill-en.js"></script>
+
+    <script src="assets/js/pages/dashboard.init.js"></script>
+
+    <!-- Plugin Js-->
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+    <!-- demo js-->
+
+    <!-- Chart JS -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.0/Chart.js'></script>
+    <!-- Chart JS -->
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <!-- Custom JS -->
+
+    <script src="assets/js/app.js"></script>
+
+    <script>
+
+    </script>
+
+</body>
+
+</html>

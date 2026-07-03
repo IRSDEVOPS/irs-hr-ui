@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+
+    <meta charset="utf-8" />
+    <title>Migrant Reporting | IRS HR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesdesign" name="author" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png">
+
+    <!-- plugin css -->
+    <link href="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css" rel="stylesheet"
+        type="text/css" />
+
+    <!-- Bootstrap Css -->
+    <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css" />
+    <!-- Icons Css -->
+    <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+    <!-- App Css-->
+    <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+    <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+
+    <!-- DataTables -->
+    <link href="assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet" type="text/css" />
+    <link href="assets/libs/datatables.net-buttons-bs4/css/buttons.bootstrap4.min.css" rel="stylesheet"
+        type="text/css" />
+
+    <!-- Responsive datatable examples -->
+    <link href="assets/libs/datatables.net-responsive-bs4/css/responsive.bootstrap4.min.css" rel="stylesheet"
+        type="text/css" />
+
+</head>
+<style>
+    .stat-illustration {
+        width: 82px;
+        height: 88px;
+        border-radius: 18px;
+        background: linear-gradient(180deg, #eef4ff 0%, #e7edf7 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #7f8fb2;
+        font-size: 38px;
+        position: absolute;
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .hours-panel-body {
+        padding: 4px 28px 0px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .hours-mini-donut {
+        width: 118px;
+        height: 118px;
+        border-radius: 50%;
+        background: conic-gradient(#f5d742 0 120deg, #4a90f0 120deg 297deg, #eef2f7 297deg 360deg);
+        position: relative;
+        flex-shrink: 0;
+        border: 8px solid #f6f8fc;
+    }
+
+    .mini-donut-inner {
+        position: absolute;
+        inset: 24px;
+        background: white;
+        border-radius: 50%;
+        box-shadow: inset 0 0 0 1px #eef2f7;
+    }
+
+    .hours-shortage {
+        font-size: 20px;
+        font-weight: 700;
+        color: #d05a45;
+    }
+
+    .hours-shortage span {
+        color: #6b7280;
+        font-weight: 500;
+        font-size: 14px;
+        margin-left: 4px;
+    }
+
+    .hours-meta {
+        color: #374151;
+        font-size: 17px;
+        font-weight: 500;
+        margin: 10px 0 14px;
+    }
+
+    .hours-progress {
+        height: 8px;
+        border-radius: 999px;
+        background: #edf1f7;
+        overflow: hidden;
+    }
+
+    .hours-progress span {
+        display: block;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #4a90f0 0%, #f5d742 100%);
+    }
+
+    #hours_donut {
+        filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.05));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+
+<body>
+
+    <!-- Begin page -->
+    <div id="layout-wrapper">
+
+        <header id="page-topbar">
+            <div class="navbar-header">
+                <div class="d-flex">
+
+                    <!-- LOGO -->
+                    <div class="navbar-brand-box">
+                        <a href="admin-index.html" class="logo logo-dark">
+                            <span class="logo-sm">
+                                <img src="assets/images/logo-dark.png" alt="" height="28">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/logo-dark.png" alt="" height="70">
+                            </span>
+                        </a>
+
+                        <a href="admin-index.html" class="logo logo-light">
+                            <span class="logo-sm">
+                                <img src="assets/images/logo-dark.png" alt="" height="22">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/logo-light.png" alt="" height="20">
+                            </span>
+                        </a>
+                    </div>
+
+                    <button type="button" class="btn btn-sm px-3 font-size-24 header-item waves-effect"
+                        id="vertical-menu-btn">
+                        <i class="mdi mdi-menu"></i>
+                    </button>
+
+
+                    <div class="topbar-social-icon me-3 d-none d-md-block">
+                        <ul class="list-inline title-tooltip m-0">
+
+
+
+
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Search input -->
+                <div class="search-wrap" id="search-wrap">
+                    <div class="search-bar">
+                        <input class="search-input form-control" placeholder="Search" />
+                        <a href="#" class="close-search toggle-search" data-target="#search-wrap">
+                            <i class="mdi mdi-close-circle"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="d-flex">
+                    <div class="dropdown d-none d-lg-inline-block">
+                        <button type="button" class="btn header-item toggle-search noti-icon waves-effect"
+                            data-target="#search-wrap">
+                            <i class="mdi mdi-magnify"></i>
+                        </button>
+                    </div>
+
+
+
+                    <div class="dropdown d-none d-lg-inline-block ms-1">
+                        <button type="button" class="btn header-item noti-icon waves-effect" data-toggle="fullscreen">
+                            <i class="mdi mdi-fullscreen"></i>
+                        </button>
+                    </div>
+
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item noti-icon waves-effect"
+                            id="page-header-notifications-dropdown" data-bs-toggle="dropdown" aria-haspopup="true"
+                            aria-expanded="false">
+                            <i class="mdi mdi-bell-outline bx-tada"></i>
+                            <span class="badge bg-danger rounded-pill">3</span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0"
+                            aria-labelledby="page-header-notifications-dropdown">
+                            <div class="p-3">
+                                <div class="row align-items-center">
+                                    <div class="col">
+                                        <h6 class="m-0"> Notifications </h6>
+                                    </div>
+                                    <div class="col-auto">
+                                        <a href="#!" class="small"> View All</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div data-simplebar style="max-height: 230px;">
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi1 rounded-circle font-size-16">
+                                                <i class="mdi mdi-passport text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Visa Expiry Reminders</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">John Doe’s visa expires in 30 days. </p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <!-- <img src="assets/images/users/avatar-3.jpg"
+                                            class="me-3 rounded-circle avatar-xs" alt="user-pic"> -->
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi2 rounded-circle font-size-16">
+                                                <i class="mdi mdi-file-document text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Missing Documents Alerts</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">3 employees have incomplete right-to-work documents.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi3 rounded-circle font-size-16">
+                                                <i class="mdi mdi-calendar-arrow-left text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Annual Leave Requests</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">Review 4 annual leave requests pending approval.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi4 rounded-circle font-size-16">
+                                                <i class="mdi mdi-close-thick text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Absence Alerts</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">David Smith has been absent for 3 consecutive days.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="p-2 border-top">
+                                <a class="btn btn-sm btn-link font-size-14 w-100 text-center" href="javascript:void(0)">
+                                    <i class="mdi mdi-arrow-right-circle me-1"></i> View More..
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <img class="rounded-circle header-profile-user" src="assets/images/users/avatar-7.jpg"
+                                alt="Header Avatar">
+                            <span class="d-none d-xl-inline-block ms-1">James</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-account-circle-outline font-size-16 align-middle me-1"></i>
+                                Profile</a>
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-wallet-outline font-size-16 align-middle me-1"></i> My Wallet</a>
+                            <a class="dropdown-item d-block" href="#"><span
+                                    class="badge badge-success float-end">11</span><i
+                                    class="mdi mdi-cog-outline font-size-16 align-middle me-1"></i> Settings</a>
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-lock-open-outline font-size-16 align-middle me-1"></i> Lock
+                                screen</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger" href="#"><i
+                                    class="mdi mdi-power font-size-16 align-middle me-1 text-danger"></i> Logout</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== Left Sidebar Start ========== -->
+        <div class="vertical-menu">
+
+            <div data-simplebar class="h-100">
+
+
+                <!-- <div class="user-sidebar text-center">
+                    <div class="dropdown">
+                        <div class="user-img">
+                            <img src="assets/images/users/avatar-7.jpg" alt="" class="rounded-circle">
+                            <span class="avatar-online bg-success"></span>
+                        </div>
+                        <div class="user-info">
+                            <h5 class="mt-3 font-size-16 text-white">James Raphael</h5>
+                            <span class="font-size-13 text-white-50">Administrator</span>
+                        </div>
+                    </div>
+                </div> -->
+
+
+
+                <!--- Sidemenu -->
+                <div id="sidebar-menu">
+                    <!-- Left Menu Start -->
+                    <ul class="metismenu list-unstyled" id="side-menu">
+                        <li class="menu-title"></li>
+
+                        <li>
+                            <a href="admin-index.html" class="waves-effect">
+                                <i class="dripicons-home"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="javascript: void(0);" class="has-arrow waves-effect">
+                                <i class="dripicons-user"></i>
+                                <span>Employee</span>
+                            </a>
+                            <ul class="sub-menu" aria-expanded="false">
+                                <li><a href="admin-new-employee.html">Add New</a></li>
+                                <li><a href="admin-employee-list-migrant.html">Migrant Employees</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="admin-calendar.html" class=" waves-effect">
+                                <i class="dripicons-calendar"></i>
+                                <span>Calendar</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-migrant-reporting.html" class=" waves-effect">
+                                <i class="dripicons-to-do"></i>
+                                <span>Migrant Reporting</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-cos-apps.html" class=" waves-effect">
+                                <i class="dripicons-device-tablet"></i>
+                                <span>COS Apps</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-solicitor.html" class=" waves-effect">
+                                <i class="dripicons-microphone"></i>
+                                <span>Speak to solicitor</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.points.homeoffice.gov.uk/gui-sms-jsf/home/SMS-003-Home.faces"
+                                target="_blank" class=" waves-effect">
+                                <i class="dripicons-message"></i>
+                                <span>Access SMS</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.gov.uk/view-right-to-work" target="_blank" class=" waves-effect">
+                                <i class="dripicons-briefcase"></i>
+                                <span>Access Right to Work Check</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-settings.html" class=" waves-effect">
+                                <i class="dripicons-gear"></i>
+                                <span>Settings</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="support.html" class=" waves-effect">
+                                <i class="dripicons-headset"></i>
+                                <span>Support</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <!-- Sidebar -->
+            </div>
+        </div>
+        <!-- Left Sidebar End -->
+
+        <!-- ============================================================== -->
+        <!-- Start right Content here -->
+        <!-- ============================================================== -->
+        <div class="main-content">
+
+            <div class="page-content">
+
+                <!-- start page title -->
+                <div class="page-title-box">
+                    <div class="container-fluid">
+                        <div class="row align-items-center justify-content-between">
+                            <div class="col-sm-6">
+                                <div class="page-title">
+                                    <h4>Reporting Summary</h4>
+
+                                </div>
+                            </div>
+                            <!-- <div class="col-sm-6">
+                                <div class="action-btn">
+                                    <a href="admin-new-reporting.html" class="">
+                                        <button class="btn btn-primary ">Add New</button>
+                                    </a>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+                <!-- end page title -->
+
+
+                <div class="container-fluid">
+
+                    <div class="page-content-wrapper">
+
+                        <div class="row">
+                            <div class="col-xl-4">
+                                <div class="card shadow-sm border-0" style="border-radius: 15px;">
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between align-items-center mb-4">
+                                            <h5 class="card-title mb-0">Employee Compliance Summary</h5>
+                                            <select class="form-select form-select-sm w-auto">
+                                                <option>Alice Wing</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="text-center py-3">
+                                            <div id="compliance_gauge" style="min-height: 200px;"></div>
+                                            <p class="text-muted mb-2 mt-4">Compliance Score: <strong>94%</strong></p>
+                                            <span class="badge bg-soft-success text-primary px-3 py-2 font-size-14">Good
+                                                Standing</span>
+                                        </div>
+
+                                        <div class="mt-4">
+                                            <h6 class="font-size-14 mb-3 fw-bold">Compliance Details</h6>
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <span><i class="mdi mdi-check-circle text-success me-2"></i>Profile
+                                                    completion</span>
+                                                <span class="fw-bold">30 <span class="text-muted">/ 30</span></span>
+                                            </div>
+                                            <div class="mb-3">
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <span><i
+                                                            class="mdi mdi-checkbox-blank-circle text-primary me-2"></i>Document
+                                                        upload</span>
+                                                    <span class="fw-bold">35 <span class="text-muted">/ 40</span></span>
+                                                </div>
+                                                <small class="text-muted ms-4">Missing 1 essential document</small>
+                                            </div>
+                                            <div class="">
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <span><i
+                                                            class="mdi mdi-checkbox-blank-circle text-warning me-2"></i>Checklist
+                                                        complete</span>
+                                                    <span class="fw-bold">25 <span class="text-muted">/ 30</span></span>
+                                                </div>
+                                                <small class="text-muted ms-4">Pending 5 low-priority items</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-8">
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm border-0"
+                                            style="border-radius: 12px; min-height: 160px;">
+                                            <div class="card-body">
+                                                <p class="text-dark fw-bold mb-3 font-size-16 mb-4 ">Total Reports Submitted</p>
+                                                <h1 class="display-5 fw-bold text-primary mb-2">28</h1>
+
+                                                <p class="text-muted  mb-0">28/40 Submitted</p>
+                                            </div>
+                                            <div class="stat-illustration report-icon">
+                                                <i class="mdi mdi-file-document-multiple-outline"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-3">
+                                        <div class="card shadow-sm border-0"
+                                            style="border-radius: 12px; min-height: 160px;">
+                                            <div class="card-body">
+                                                <p class="text-dark fw-bold font-size-16 mb-4">Unsubmitted Reports</p>
+                                                <div class="d-flex align-items-center">
+                                                    <h1 class="display-5 fw-bold text-danger mb-0 me-3">12</h1>
+
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <div class="card shadow-sm border-0 compliance-panel stat-panel"
+                                            style="border-radius: 15px;">
+                                            <div class="card-body">
+                                                <p class="text-muted  mb-4 fw-bold font-size-16">Shortage of Work Hours</p>
+                                                <div class="hours-panel-body">
+
+                                                    <div class="chart-wrapper d-flex align-items-center justify-content-center"
+                                                        style="width: 100px; height: 100px;">
+                                                        <div id="hours_donut"></div>
+                                                    </div>
+
+                                                    <div class="hours-content">
+                                                        <div class="hours-shortage">7 hrs <span>Shortage</span></div>
+                                                        <div class="hours-meta font-size-14">33 Worked / 40 Expected
+                                                        </div>
+                                                        <div class="hours-progress">
+                                                            <span style="width:82.5%"></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card shadow-sm border-0 " style="border-radius: 15px;">
+                                    <div class="card-body">
+                                        <h5 class="card-title mb-4 fw-bold font-size-16">RTW - Right to Work Details</h5>
+                                        <ul class="list-group list-group-flush">
+                                            <li
+                                                class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                                <span><i class="mdi mdi-check-circle text-success me-2"></i>RTW Check
+                                                    Completed</span>
+                                                <span class=" fw-medium">Yes</span>
+                                            </li>
+                                            <li
+                                                class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                                <span><i class="mdi mdi-calendar-text text-primary me-2"></i>RTW
+                                                    Date</span>
+                                                <span class="fw-medium">15 Oct, 2025</span>
+                                            </li>
+                                            <li
+                                                class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                                <span><i class="mdi mdi-check-circle text-success me-2"></i>Has RTW been
+                                                    added to Checklist</span>
+                                                <span class=" fw-medium">Yes</span>
+                                            </li>
+                                            <li
+                                                class="list-group-item d-flex justify-content-between align-items-center px-0">
+                                                <span><i class="mdi mdi-check-circle text-success me-2"></i>Has RTW PDF
+                                                    been added to RTW folder</span>
+                                                <span class=" fw-medium">Yes</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div> <!-- container-fluid -->
+        </div>
+        <!-- End Page-content -->
+
+        <footer class="footer">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-6">
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="text-sm-end d-none d-sm-block">
+                            <script>document.write(new Date().getFullYear())</script> © IRS Limited.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- end main content-->
+
+    </div>
+    <!-- END layout-wrapper -->
+
+    <!-- Right Sidebar -->
+    <div class="right-bar">
+        <div data-simplebar class="h-100">
+            <div class="rightbar-title d-flex align-items-center px-3 py-4">
+
+                <h5 class="m-0 me-2">Settings</h5>
+
+                <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+                    <i class="mdi mdi-close noti-icon"></i>
+                </a>
+            </div>
+
+            <!-- Settings -->
+            <hr class="mt-0" />
+            <h6 class="text-center mb-0">Choose Layouts</h6>
+
+            <div class="p-4">
+                <div class="mb-2">
+                    <img src="assets/images/layouts/layout-1.jpg" class="img-fluid img-thumbnail" alt="layout-1">
+                </div>
+
+                <div class="form-check form-switch mb-3">
+                    <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+                    <label class="form-check-label" for="light-mode-switch">Light Mode</label>
+                </div>
+
+                <div class="mb-2">
+                    <img src="assets/images/layouts/layout-2.jpg" class="img-fluid img-thumbnail" alt="layout-2">
+                </div>
+                <div class="form-check form-switch mb-3">
+                    <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch"
+                        data-bsStyle="assets/css/bootstrap-dark.min.css" data-appStyle="assets/css/app-dark.min.css">
+                    <label class="form-check-label" for="dark-mode-switch">Dark Mode</label>
+                </div>
+
+                <div class="mb-2">
+                    <img src="assets/images/layouts/layout-3.jpg" class="img-fluid img-thumbnail" alt="layout-3">
+                </div>
+                <div class="form-check form-switch mb-5">
+                    <input class="form-check-input theme-choice" type="checkbox" id="rtl-mode-switch"
+                        data-appStyle="assets/css/app-rtl.min.css">
+                    <label class="form-check-label" for="rtl-mode-switch">RTL Mode</label>
+                </div>
+
+
+            </div>
+
+        </div> <!-- end slimscroll-menu-->
+    </div>
+    <!-- /Right-bar -->
+
+    <!-- Right bar overlay-->
+    <div class="rightbar-overlay"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/libs/jquery/jquery.min.js"></script>
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/metismenu/metisMenu.min.js"></script>
+    <script src="assets/libs/simplebar/simplebar.min.js"></script>
+    <script src="assets/libs/node-waves/waves.min.js"></script>
+
+    <!-- apexcharts -->
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+
+    <!-- Plugins js-->
+    <script src="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js"></script>
+    <script src="assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-world-mill-en.js"></script>
+
+    <script src="assets/js/pages/dashboard.init.js"></script>
+
+    <!-- Plugin Js-->
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+    <!-- demo js-->
+
+    <!-- Chart JS -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.0/Chart.js'></script>
+    <!-- Chart JS -->
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <!-- Custom JS -->
+
+    <!-- Required datatable js -->
+    <script src="assets/libs/datatables.net/js/jquery.dataTables.min.js"></script>
+    <script src="assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
+    <script src="assets/libs/datatables.net-buttons/js/dataTables.buttons.min.js"></script>
+    <script src="assets/libs/datatables.net-buttons-bs4/js/buttons.bootstrap4.min.js"></script>
+    <script src="assets/libs/jszip/jszip.min.js"></script>
+    <script src="assets/libs/pdfmake/build/pdfmake.min.js"></script>
+    <script src="assets/libs/pdfmake/build/vfs_fonts.js"></script>
+    <script src="assets/libs/datatables.net-buttons/js/buttons.html5.min.js"></script>
+    <script src="assets/libs/datatables.net-buttons/js/buttons.print.min.js"></script>
+    <script src="assets/libs/datatables.net-buttons/js/buttons.colVis.min.js"></script>
+    <!-- Responsive examples -->
+    <script src="assets/libs/datatables.net-responsive/js/dataTables.responsive.min.js"></script>
+    <script src="assets/libs/datatables.net-responsive-bs4/js/responsive.bootstrap4.min.js"></script>
+
+    <!-- Datatable init js -->
+    <script src="assets/js/pages/datatables.init.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Compliance Gauge
+            var gaugeOptions = {
+                series: [94],
+                chart: { type: 'radialBar', height: 250, sparkline: { enabled: true } },
+                plotOptions: {
+                    radialBar: {
+                        startAngle: -90,
+                        endAngle: 90,
+                        track: { background: "#e7e7e7", strokeWidth: '97%' },
+                        dataLabels: {
+                            name: { show: false },
+                            value: { offsetY: -2, fontSize: '30px', fontWeight: 'bold' }
+                        }
+                    }
+                },
+                grid: { padding: { top: -10 } },
+                fill: {
+                    type: 'gradient',
+                    gradient: { gradientToColors: ['#87D411'], stops: [0, 100] }
+                },
+                labels: ['Average Results'],
+            };
+            new ApexCharts(document.querySelector("#compliance_gauge"), gaugeOptions).render();
+            var workedHours = 33;
+            var shortageHours = 7; // Corrected math: 40 - 33 = 7
+
+            var donutOptions = {
+                series: [workedHours, shortageHours],
+                chart: {
+                    type: 'donut',
+                    height: 120,
+                    sparkline: {
+                        enabled: true // Removes padding and extra space
+                    }
+                },
+                // Exact Hex Codes: Blue (#4a90f0) and Yellow (#f5d742)
+                colors: ['#4a90f0', '#f5d742'],
+                labels: ['Worked', 'Shortage'],
+                stroke: {
+                    width: 0 // Makes the segments touch perfectly
+                },
+                plotOptions: {
+                    pie: {
+                        expandOnClick: false,
+                        donut: {
+                            size: '62%' // Exact thickness from your reference image
+                        }
+                    }
+                },
+                dataLabels: {
+                    enabled: false
+                },
+                legend: {
+                    show: false
+                },
+                tooltip: {
+                    enabled: true,
+                    theme: 'light',
+                    y: {
+                        formatter: function (val) {
+                            return val + " hrs";
+                        }
+                    }
+                }
+            };
+
+            // Render the chart
+            var chart = new ApexCharts(document.querySelector("#hours_donut"), donutOptions);
+            chart.render();
+        });
+
+    </script>
+
+</body>
+
+</html>

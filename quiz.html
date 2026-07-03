@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Quiz | IRS HR</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+        <link rel="shortcut icon" href="assets/images/favicon.png">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <style>
+       body {
+           font-family: 'Inter', sans-serif;
+       }
+       .quiz-option {
+           transition: all 0.2s ease-in-out;
+       }
+       .quiz-option:hover {
+           transform: translateY(-2px);
+           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+       }
+       .quiz-option.selected {
+           border-color: #3b82f6;
+           background-color: #eff6ff;
+       }
+       .fade-in {
+           animation: fadeIn 0.5s ease-in-out;
+       }
+       @keyframes fadeIn {
+           from { opacity: 0; transform: translateY(10px); }
+           to { opacity: 1; transform: translateY(0); }
+       }
+   </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex items-center justify-center min-h-screen p-4">
+
+  <img src="assets/images/logo-dark.png" alt="" height="28"  class="quiz-logo">
+   <div id="quiz-container" class="w-full max-w-2xl mx-auto">
+
+
+       <!-- Start Screen -->
+       <div id="start-screen" class="text-center bg-white p-8 md:p-12 rounded-2xl shadow-lg fade-in">
+           <div class="mb-4">
+               <svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+           </div>
+           <h1 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Sponsor Licence Compliance Health Check</h1>
+           <p class="text-slate-600 mb-8 max-w-xl mx-auto">Are your HR processes fully compliant with UKVI rules? Take this 2-minute quiz to assess your risk level and find out how to protect your business.</p>
+           <button id="start-quiz-btn" class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-all duration-300 text-lg shadow-md hover:shadow-lg">Start the Health Check</button>
+       </div>
+
+
+       <!-- Quiz Screen -->
+       <div id="quiz-screen" class="hidden bg-white p-8 md:p-12 rounded-2xl shadow-lg">
+           <div id="question-container" class="fade-in">
+               <p id="progress-text" class="text-sm text-slate-500 mb-2"></p>
+               <div class="w-full bg-slate-200 rounded-full h-2.5 mb-6">
+                   <div id="progress-bar" class="bg-blue-600 h-2.5 rounded-full" style="width: 0%"></div>
+               </div>
+               <h2 id="question-text" class="text-2xl font-bold text-slate-900 mb-6"></h2>
+               <div id="options-container" class="space-y-4"></div>
+           </div>
+           <button id="next-btn" class="mt-8 w-full bg-blue-600 text-white font-bold py-3 px-6 rounded-full hover:bg-blue-700 transition-all duration-300 disabled:bg-slate-300 disabled:cursor-not-allowed">Next</button>
+       </div>
+
+
+       <!-- Lead Capture Screen -->
+       <div id="lead-capture-screen" class="hidden text-center bg-white p-8 md:p-12 rounded-2xl shadow-lg fade-in">
+            <div class="mb-4">
+               <svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+           </div>
+           <h2 class="text-3xl font-bold text-slate-900 mb-3">You're All Done!</h2>
+           <p class="text-slate-600 mb-6">Enter your details below to get your personalized compliance score and free recommendations to protect your sponsor licence.</p>
+           <form id="lead-form" class="space-y-4">
+               <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+               <input type="email" id="email" placeholder="Work Email" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+               <input type="text" id="company" placeholder="Company Name" class="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" required>
+               <button type="submit" id="submit-lead-btn" class="w-full bg-blue-600 text-white font-bold py-3 px-6 rounded-full hover:bg-blue-700 transition-all duration-300 text-lg">Get My Results</button>
+           </form>
+       </div>
+
+
+       <!-- Results Screen -->
+       <div id="results-screen" class="hidden text-center bg-white p-8 md:p-12 rounded-2xl shadow-lg fade-in">
+           <h2 class="text-2xl font-semibold text-slate-900 mb-2">Your Compliance Score:</h2>
+           <p id="score-text" class="text-5xl font-bold mb-4"></p>
+           <p id="score-category" class="text-xl font-semibold mb-6"></p>
+           <div id="results-description" class="text-slate-600 mb-8 text-left border-t border-slate-200 pt-6"></div>
+           <a href="https://irshr.co.uk/" target="_blank" class="w-full block bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-all duration-300 text-lg shadow-md hover:shadow-lg">Discover How IRS HR Can Help</a>
+       </div>
+   </div>
+
+
+   <script>
+       // --- QUIZ DATA ---
+       const quizData = [
+           {
+               question: "How do you currently track visa expiry dates for your sponsored employees?",
+               options: [
+                   { text: "We don't have a formal system.", points: 3 },
+                   { text: "Using manual spreadsheets and calendar reminders.", points: 2 },
+                   { text: "With automated software that sends alerts.", points: 1 }
+               ]
+           },
+           {
+               question: "How often do you conduct Right to Work checks?",
+               options: [
+                   { text: "Only once before the employee starts.", points: 3 },
+                   { text: "Before they start and a follow-up if their visa is time-limited.", points: 2 },
+                   { text: "We have a fully automated and audited process for initial and follow-up checks.", points: 1 }
+               ]
+           },
+           {
+               question: "When a sponsored employee's circumstances change (e.g., job title, salary), how quickly do you report it to UKVI via the Sponsor Management System (SMS)?",
+               options: [
+                   { text: "We're not sure what needs to be reported.", points: 3 },
+                   { text: "We try to report within a few weeks.", points: 2 },
+                   { text: "We report all required changes within 10 working days.", points: 1 }
+               ]
+           },
+           {
+               question: "Where do you store mandatory documents for sponsored employees (e.g., passport copies, BRPs, contact details)?",
+               options: [
+                   { text: "In various physical files or unsecured digital folders.", points: 3 },
+                   { text: "In a central, organized digital folder.", points: 2 },
+                   { text: "In a secure, access-controlled HR system designed for compliance.", points: 1 }
+               ]
+           },
+           {
+               question: "How confident are you that your key personnel fully understand all their sponsor duties?",
+               options: [
+                   { text: "Not confident, the rules are very complex.", points: 3 },
+                   { text: "Somewhat confident, but we could use a refresher.", points: 2 },
+                   { text: "Very confident, we have regular training and access to legal advice.", points: 1 }
+               ]
+           }
+       ];
+
+
+       // --- DOM ELEMENTS ---
+       const startScreen = document.getElementById('start-screen');
+       const quizScreen = document.getElementById('quiz-screen');
+       const leadCaptureScreen = document.getElementById('lead-capture-screen');
+       const resultsScreen = document.getElementById('results-screen');
+
+
+       const startBtn = document.getElementById('start-quiz-btn');
+       const nextBtn = document.getElementById('next-btn');
+       const leadForm = document.getElementById('lead-form');
+
+
+       const questionText = document.getElementById('question-text');
+       const optionsContainer = document.getElementById('options-container');
+       const progressBar = document.getElementById('progress-bar');
+       const progressText = document.getElementById('progress-text');
+
+
+       const scoreText = document.getElementById('score-text');
+       const scoreCategory = document.getElementById('score-category');
+       const resultsDescription = document.getElementById('results-description');
+
+
+       // --- QUIZ STATE ---
+       let currentQuestionIndex = 0;
+       let score = 0;
+       let selectedOption = null;
+
+
+       // --- EVENT LISTENERS ---
+       startBtn.addEventListener('click', startQuiz);
+       nextBtn.addEventListener('click', handleNextQuestion);
+       leadForm.addEventListener('submit', showResults);
+
+
+       // --- FUNCTIONS ---
+       function startQuiz() {
+           startScreen.classList.add('hidden');
+           quizScreen.classList.remove('hidden');
+           displayQuestion();
+       }
+
+
+       function displayQuestion() {
+           // Reset for next question
+           selectedOption = null;
+           nextBtn.disabled = true;
+           optionsContainer.innerHTML = '';
+          
+           const question = quizData[currentQuestionIndex];
+           questionText.textContent = question.question;
+
+
+           // Update progress
+           const progressPercentage = ((currentQuestionIndex) / quizData.length) * 100;
+           progressBar.style.width = `${progressPercentage}%`;
+           progressText.textContent = `Question ${currentQuestionIndex + 1} of ${quizData.length}`;
+
+
+           // Create option buttons
+           question.options.forEach(option => {
+               const button = document.createElement('button');
+               button.textContent = option.text;
+               button.className = 'quiz-option w-full text-left p-4 border-2 border-slate-200 rounded-lg hover:bg-slate-100';
+               button.onclick = () => selectOption(button, option.points);
+               optionsContainer.appendChild(button);
+           });
+          
+           // Add fade-in animation
+           document.getElementById('question-container').classList.remove('fade-in');
+           void document.getElementById('question-container').offsetWidth; // Trigger reflow
+           document.getElementById('question-container').classList.add('fade-in');
+       }
+
+
+       function selectOption(button, points) {
+           // Remove selection from other options
+           Array.from(optionsContainer.children).forEach(child => {
+               child.classList.remove('selected');
+           });
+
+
+           // Select the new option
+           button.classList.add('selected');
+           selectedOption = points;
+           nextBtn.disabled = false;
+       }
+      
+       function handleNextQuestion() {
+           if (selectedOption !== null) {
+               score += selectedOption;
+               currentQuestionIndex++;
+
+
+               if (currentQuestionIndex < quizData.length) {
+                   displayQuestion();
+               } else {
+                   // End of quiz, show lead capture
+                   quizScreen.classList.add('hidden');
+                   leadCaptureScreen.classList.remove('hidden');
+               }
+           }
+       }
+
+
+       function showResults(e) {
+           e.preventDefault();
+           // In a real application, you would send the lead data (name, email, company) to your CRM here.
+          
+           leadCaptureScreen.classList.add('hidden');
+           resultsScreen.classList.remove('hidden');
+          
+           let category, description, color;
+
+
+           if (score <= 6) {
+               category = "Low Risk";
+               color = "text-green-600";
+               description = `
+                   <h3 class="font-bold text-lg mb-2">Excellent Work!</h3>
+                   <p class="mb-4">Your responses suggest you have robust compliance processes in place. This is the gold standard for protecting a sponsor licence.</p>
+                   <p>To maintain this high standard and further streamline your processes, consider how IRS HR's automated platform can reduce administrative burden and provide instant access to legal support, ensuring you're always ahead of any changes.</p>
+               `;
+           } else if (score <= 10) {
+               category = "Medium Risk";
+               color = "text-yellow-500";
+               description = `
+                   <h3 class="font-bold text-lg mb-2">Needs Improvement</h3>
+                   <p class="mb-4">Your processes are on the right track, but there are some gaps that could put your sponsor licence at risk. Manual tracking and delayed reporting are common pitfalls that UKVI inspectors look for.</p>
+                   <p>This is the most common category for businesses, and it's where automation can make the biggest difference. IRS HR can help you close these gaps by automating visa tracking, centralizing records, and simplifying reporting.</p>
+               `;
+           } else {
+               category = "High Risk";
+               color = "text-red-600";
+               description = `
+                   <h3 class="font-bold text-lg mb-2">Urgent Action Required</h3>
+                   <p class="mb-4">Your responses indicate significant compliance risks that could lead to severe penalties, including fines or the revocation of your sponsor licence. A lack of formal systems for tracking and reporting is a major red flag for UKVI.</p>
+                   <p>We strongly recommend reviewing your processes immediately. IRS HR is designed specifically to solve these challenges, providing an all-in-one system to manage compliance, automate checks, and ensure you never miss a deadline.</p>
+               `;
+           }
+
+
+           scoreText.textContent = `${100 - Math.round(((score - 5) / 10) * 100)}%`; // A simple scoring algorithm
+           scoreCategory.textContent = category;
+           scoreCategory.className += ` ${color}`;
+           resultsDescription.innerHTML = description;
+       }
+
+
+   </script>
+</body>
+</html>

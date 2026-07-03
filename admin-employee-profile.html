@@ -1,0 +1,2536 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+
+  <meta charset="utf-8" />
+  <title>Profile | IRS HR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+  <meta content="Themesdesign" name="author" />
+  <!-- App favicon -->
+  <link rel="shortcut icon" href="assets/images/favicon.png">
+
+  <!-- plugin css -->
+  <link href="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css" rel="stylesheet"
+    type="text/css" />
+
+  <!-- Bootstrap Css -->
+  <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css" />
+  <!-- Icons Css -->
+  <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+  <!-- App Css-->
+  <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+  <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+
+  <!-- DataTables -->
+  <link href="assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet" type="text/css" />
+  <link href="assets/libs/datatables.net-buttons-bs4/css/buttons.bootstrap4.min.css" rel="stylesheet" type="text/css" />
+
+  <!-- Responsive datatable examples -->
+  <link href="assets/libs/datatables.net-responsive-bs4/css/responsive.bootstrap4.min.css" rel="stylesheet"
+    type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+</head>
+
+
+<body>
+
+  <!-- Begin page -->
+  <div id="layout-wrapper">
+
+    <header id="page-topbar">
+      <div class="navbar-header">
+        <div class="d-flex">
+
+          <!-- LOGO -->
+          <div class="navbar-brand-box">
+            <a href="admin-index.html" class="logo logo-dark">
+              <span class="logo-sm">
+                <img src="assets/images/logo-dark.png" alt="" height="28">
+              </span>
+              <span class="logo-lg">
+                <img src="assets/images/logo-dark.png" alt="" height="70">
+              </span>
+            </a>
+
+            <a href="admin-index.html" class="logo logo-light">
+              <span class="logo-sm">
+                <img src="assets/images/logo-dark.png" alt="" height="22">
+              </span>
+              <span class="logo-lg">
+                <img src="assets/images/logo-light.png" alt="" height="20">
+              </span>
+            </a>
+          </div>
+
+          <button type="button" class="btn btn-sm px-3 font-size-24 header-item waves-effect" id="vertical-menu-btn">
+            <i class="mdi mdi-menu"></i>
+          </button>
+
+
+          <div class="topbar-social-icon me-3 d-none d-md-block">
+            <ul class="list-inline title-tooltip m-0">
+
+
+
+
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Search input -->
+        <div class="search-wrap" id="search-wrap">
+          <div class="search-bar">
+            <input class="search-input form-control" placeholder="Search" />
+            <a href="#" class="close-search toggle-search" data-target="#search-wrap">
+              <i class="mdi mdi-close-circle"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="d-flex">
+          <div class="dropdown d-none d-lg-inline-block">
+            <button type="button" class="btn header-item toggle-search noti-icon waves-effect"
+              data-target="#search-wrap">
+              <i class="mdi mdi-magnify"></i>
+            </button>
+          </div>
+
+
+
+          <div class="dropdown d-none d-lg-inline-block ms-1">
+            <button type="button" class="btn header-item noti-icon waves-effect" data-toggle="fullscreen">
+              <i class="mdi mdi-fullscreen"></i>
+            </button>
+          </div>
+
+          <div class="dropdown d-inline-block">
+            <button type="button" class="btn header-item noti-icon waves-effect" id="page-header-notifications-dropdown"
+              data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <i class="mdi mdi-bell-outline bx-tada"></i>
+              <span class="badge bg-danger rounded-pill">3</span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0"
+              aria-labelledby="page-header-notifications-dropdown">
+              <div class="p-3">
+                <div class="row align-items-center">
+                  <div class="col">
+                    <h6 class="m-0"> Notifications </h6>
+                  </div>
+                  <div class="col-auto">
+                    <a href="#!" class="small"> View All</a>
+                  </div>
+                </div>
+              </div>
+              <div data-simplebar style="max-height: 230px;">
+                <a href="" class="text-reset notification-item">
+                  <div class="media">
+                    <div class="avatar-xs me-3">
+                      <span class="avatar-title bg-notifi1 rounded-circle font-size-16">
+                        <i class="mdi mdi-passport text-white"></i>
+                      </span>
+                    </div>
+                    <div class="media-body">
+                      <h6 class="mt-0 mb-1">Visa Expiry Reminders</h6>
+                      <div class="font-size-13 text-muted">
+                        <p class="mb-1">John Doe’s visa expires in 30 days. </p>
+                        <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+                <a href="" class="text-reset notification-item">
+                  <div class="media">
+                    <!-- <img src="assets/images/users/avatar-3.jpg"
+                                            class="me-3 rounded-circle avatar-xs" alt="user-pic"> -->
+                    <div class="avatar-xs me-3">
+                      <span class="avatar-title bg-notifi2 rounded-circle font-size-16">
+                        <i class="mdi mdi-file-document text-white"></i>
+                      </span>
+                    </div>
+                    <div class="media-body">
+                      <h6 class="mt-0 mb-1">Missing Documents Alerts</h6>
+                      <div class="font-size-13 text-muted">
+                        <p class="mb-1">3 employees have incomplete right-to-work documents.</p>
+                        <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+                <a href="" class="text-reset notification-item">
+                  <div class="media">
+                    <div class="avatar-xs me-3">
+                      <span class="avatar-title bg-notifi3 rounded-circle font-size-16">
+                        <i class="mdi mdi-calendar-arrow-left text-white"></i>
+                      </span>
+                    </div>
+                    <div class="media-body">
+                      <h6 class="mt-0 mb-1">Annual Leave Requests</h6>
+                      <div class="font-size-13 text-muted">
+                        <p class="mb-1">Review 4 annual leave requests pending approval.</p>
+                        <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+
+                <a href="" class="text-reset notification-item">
+                  <div class="media">
+                    <div class="avatar-xs me-3">
+                      <span class="avatar-title bg-notifi4 rounded-circle font-size-16">
+                        <i class="mdi mdi-close-thick text-white"></i>
+                      </span>
+                    </div>
+                    <div class="media-body">
+                      <h6 class="mt-0 mb-1">Absence Alerts</h6>
+                      <div class="font-size-13 text-muted">
+                        <p class="mb-1">David Smith has been absent for 3 consecutive days.</p>
+                        <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="p-2 border-top">
+                <a class="btn btn-sm btn-link font-size-14 w-100 text-center" href="javascript:void(0)">
+                  <i class="mdi mdi-arrow-right-circle me-1"></i> View More..
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dropdown d-inline-block">
+            <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+              data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <img class="rounded-circle header-profile-user" src="assets/images/users/avatar-7.jpg"
+                alt="Header Avatar">
+              <span class="d-none d-xl-inline-block ms-1">James</span>
+              <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+            </button>
+            <div class="dropdown-menu dropdown-menu-end">
+              <!-- item-->
+              <a class="dropdown-item" href="#"><i
+                  class="mdi mdi-account-circle-outline font-size-16 align-middle me-1"></i> Profile</a>
+              <a class="dropdown-item" href="#"><i class="mdi mdi-wallet-outline font-size-16 align-middle me-1"></i> My
+                Wallet</a>
+              <a class="dropdown-item d-block" href="#"><span class="badge badge-success float-end">11</span><i
+                  class="mdi mdi-cog-outline font-size-16 align-middle me-1"></i> Settings</a>
+              <a class="dropdown-item" href="#"><i class="mdi mdi-lock-open-outline font-size-16 align-middle me-1"></i>
+                Lock screen</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item text-danger" href="#"><i
+                  class="mdi mdi-power font-size-16 align-middle me-1 text-danger"></i> Logout</a>
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+    </header>
+
+    <!-- ========== Left Sidebar Start ========== -->
+    <div class="vertical-menu">
+
+      <div data-simplebar class="h-100">
+
+
+        <!-- <div class="user-sidebar text-center">
+                    <div class="dropdown">
+                        <div class="user-img">
+                            <img src="assets/images/users/avatar-7.jpg" alt="" class="rounded-circle">
+                            <span class="avatar-online bg-success"></span>
+                        </div>
+                        <div class="user-info">
+                            <h5 class="mt-3 font-size-16 text-white">James Raphael</h5>
+                            <span class="font-size-13 text-white-50">Administrator</span>
+                        </div>
+                    </div>
+                </div> -->
+
+
+
+        <!--- Sidemenu -->
+        <div id="sidebar-menu">
+          <!-- Left Menu Start -->
+          <ul class="metismenu list-unstyled" id="side-menu">
+            <li class="menu-title"></li>
+
+            <li>
+              <a href="admin-index.html" class="waves-effect">
+                <i class="dripicons-home"></i>
+                <span>Dashboard</span>
+              </a>
+            </li>
+
+            <li class="mm-active">
+              <a href="javascript: void(0);" class="has-arrow waves-effect active">
+                <i class="dripicons-user"></i>
+                <span>Employee</span>
+              </a>
+              <ul class="sub-menu" aria-expanded="false">
+                <li><a href="admin-new-employee.html">Add New</a></li>
+                <li><a href="admin-employee-list-migrant.html">Migrant Employees</a></li>
+              </ul>
+            </li>
+
+            <li>
+              <a href="admin-calendar.html" class=" waves-effect">
+                <i class="dripicons-calendar"></i>
+                <span>Calendar</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="admin-migrant-reporting.html" class=" waves-effect">
+                <i class="dripicons-to-do"></i>
+                <span>Migrant Reporting</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="admin-cos-apps.html" class=" waves-effect">
+                <i class="dripicons-device-tablet"></i>
+                <span>COS Apps</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="admin-solicitor.html" class=" waves-effect">
+                <i class="dripicons-headset"></i>
+                <span>Speak to solicitor</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.points.homeoffice.gov.uk/gui-sms-jsf/home/SMS-003-Home.faces" target="_blank"
+                class=" waves-effect">
+                <i class="dripicons-message"></i>
+                <span>Access SMS</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.gov.uk/view-right-to-work" target="_blank" class=" waves-effect">
+                <i class="dripicons-briefcase"></i>
+                <span>Access Right to Work Check</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="admin-settings.html" class=" waves-effect">
+                <i class="dripicons-gear"></i>
+                <span>Settings</span>
+              </a>
+            </li>
+
+          </ul>
+        </div>
+        <!-- Sidebar -->
+      </div>
+    </div>
+    <!-- Left Sidebar End -->
+
+    <!-- ============================================================== -->
+    <!-- Start right Content here -->
+    <!-- ============================================================== -->
+    <div class="main-content">
+
+      <div class="page-content">
+
+        <!-- start page title -->
+        <div class="page-title-box">
+          <div class="container-fluid">
+            <div class="row align-items-center">
+              <div class="col-sm-6">
+                <div class="page-title">
+                   <!-- <ol class="breadcrumb m-0">
+                      <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboard</a></li>
+                      <li class="breadcrumb-item"><a href="admin-employee-list.html">Employee List</a></li>
+                      <li class="breadcrumb-item active">Employee Profile</li>
+                  </ol> -->
+                  <button class="btn btn-primary upload-files-btn"><i class="mdi mdi-arrow-left ep-icon" ></i>Go back to Employee List</button>
+                  <br>
+                  <br>
+                  <h4>View Your Admin Profile</h4>
+                  <p style="color: black;"> Securely manage and store your compliance and employee documents in one place. </p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end page title -->
+
+
+        <div class="container-fluid">
+          <div class="row">
+          <div class="col-md-8">
+            <div class="card info-card employee-card-0 p-0 b-10">
+
+              <div class="card-body">
+
+                <div class="d-flex align-items-center justify-content-between user-details">
+                  <div class="d-flex align-items-center c-body-div1">
+                    <img src="assets/images/users/avatar-7.jpg" alt="User Image" class="rounded-circle">
+
+                    <div>
+                      <h5 class="user-profile-name">James Simsons</h5>
+                      <p class="user-profile-role">Senior Employee</p>
+                    </div>
+
+                  </div>
+                 <div class="c-body-div2">
+ <div class="info-row r1">
+      <div class="info-field f1">
+        <h5 class="label">Phone Number</h5>
+        <p class="label-data">+441174960827</p>
+      </div>
+
+      <div class="info-field f2">
+        <h5 class="label">Email Address</h5>
+        <p class="label-data email-val">charlotte.brown@example.com</p>
+      </div>
+</div> <div class="info-row r2">
+      <div class="info-field f1">
+        <h5 class="label"><i class="far fa-calendar-alt" style="margin-right:4px;color:#8a92a0"></i> Visa Expiry Date</h5>
+        <p class="label-data">24 Sep, 2025</p>
+      </div>
+
+      <div class="info-field f2">
+        <h5 class="label"><i class="far fa-clock" style="margin-right:4px;color:#8a92a0"></i> CoS Weekly Hours</h5>
+        <p class="label-data"><i class="fas fa-building" style="font-size:11px;color:#8a92a0"></i> 39</p>
+      </div>
+</div>
+    </div>
+
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="comp-card">
+            <div class="comp-div" >
+              <div class="gauge-wrap">
+                <canvas id="gc" width="100" height="100" style="display: block; box-sizing: border-box; height: 100px; width: 100px;"></canvas>
+                <div class="gauge-center">
+                  <span class="score-num">92</span>
+                  <span class="score-grade">High</span>
+                  <span class="score-label">compliance</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="metrics">
+              <div class="metric-row">
+                <div class="dot dot-green"></div>
+                <div class="metric-info">
+                  <div class="metric-title">Profile completion</div>
+                  <div class="metric-sub">Completed on time</div>
+                 
+                </div>
+                <div class="metric-val">30/30</div>
+              </div>
+               <div class="bar-track"><div class="bar-fill" ></div></div>
+              <div class="metric-row">
+                <div class="dot dot-blue"></div>
+                <div class="metric-info">
+                  <div class="metric-title">Document upload</div>
+                  <div class="metric-sub">Pending 1 essential document</div>
+                </div>
+                <div class="metric-val">35/40</div>
+              </div>
+               <div class="bar-track"><div class="bar-fill"></div></div>
+
+              <div class="metric-row">
+                <div class="dot dot-amber"></div>
+                <div class="metric-info">
+                  <div class="metric-title">Checklist complete</div>
+                  <div class="metric-sub">Pending 5 low-priority items</div>
+                </div>
+                <div class="metric-val">25/30</div>
+              </div>
+            </div>
+            </div>
+          </div>
+          </div>
+          <div class="page-content-wrapper">
+            <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="pills-personal-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-personal" type="button" role="tab" aria-controls="pills-personal"
+                  aria-selected="true"><i class="mdi mdi-account-outline ep-icon"></i>Personal Information</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-sponsorship-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-sponsorship" type="button" role="tab" aria-controls="pills-sponsorship"
+                  aria-selected="false"><i class="mdi mdi-hand-heart-outline ep-icon"></i>Sponsorship Details</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-doc-tab" data-bs-toggle="pill" data-bs-target="#pills-doc"
+                  type="button" role="tab" aria-controls="pills-doc" aria-selected="false"><i
+                    class="mdi mdi-file-document-outline ep-icon"></i>Documents</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-list-tab" data-bs-toggle="pill" data-bs-target="#pills-list"
+                  type="button" role="tab" aria-controls="pills-list" aria-selected="false"><i
+                    class="mdi mdi-checkbox-multiple-marked-outline ep-icon"></i>Checklist</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-leave-tab" data-bs-toggle="pill" data-bs-target="#pills-leave"
+                  type="button" role="tab" aria-controls="pills-leave" aria-selected="false"><i
+                    class="mdi mdi-checkbox-multiple-marked-outline ep-icon"></i>Leaves</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-work-hour-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-work-hour" type="button" role="tab" aria-controls="pills-work-hour"
+                  aria-selected="false"><i class="mdi mdi-clock-fast ep-icon"></i>Working hours</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-payroll-tab" data-bs-toggle="pill" data-bs-target="#pills-payroll"
+                  type="button" role="tab" aria-controls="pills-payroll" aria-selected="false"><i
+                    class="mdi mdi-credit-card-outline ep-icon"></i>Payroll</button>
+              </li>
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+              <div class="tab-pane fade show active" id="pills-personal" role="tabpanel"
+                aria-labelledby="pills-personal-tab">
+                <section class="section profile">
+                  <div class="row">
+
+                    <div class="col-lg-12">
+                      <div class="row">
+
+                        <!-- Employee Card -->
+                        <div class="col-xxl-12 col-md-12">
+                          <div class="card info-card employee-card-0">
+
+                            <div class="row user-profile-details">
+                              <div class="col-xl-6">
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Current home</div>
+                                  <div class="col-lg-8 col-md-8">79 St Albans Rd, Watford, UK</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Nationality</div>
+                                  <div class="col-lg-8 col-md-8">Asian</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Place of birth</div>
+                                  <div class="col-lg-8 col-md-8">Watford</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Country of birth</div>
+                                  <div class="col-lg-8 col-md-8">UK</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Date of birth</div>
+                                  <div class="col-lg-8 col-md-8">13th May 1970</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">National Insurance number</div>
+                                  <div class="col-lg-8 col-md-8">124666895</div>
+                                </div>
+
+
+                              </div>
+                              <div class="col-xl-6">
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Postal Code</div>
+                                  <div class="col-lg-8 col-md-8">WD17 1SJ</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Passport no </div>
+                                  <div class="col-lg-8 col-md-8">N114526 </div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Issue date</div>
+                                  <div class="col-lg-8 col-md-8">13th Nov 2020</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Expiry date </div>
+                                  <div class="col-lg-8 col-md-8">13th Nov 2030 </div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Place of issue </div>
+                                  <div class="col-lg-8 col-md-8">United Kingdom </div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Gender </div>
+                                  <div class="col-lg-8 col-md-8">Male </div>
+                                </div>
+
+
+                              </div>
+                            </div>
+
+                          </div>
+                        </div><!-- End Employee Card -->
+
+
+                      </div>
+
+                    </div>
+
+                  </div>
+                </section>
+
+              </div>
+              <!-- End Personal -->
+
+              <div class="tab-pane fade" id="pills-sponsorship" role="tabpanel" aria-labelledby="pills-sponsorship-tab">
+                <section class="section profile">
+                  <div class="row">
+
+                    <div class="col-lg-12">
+                      <div class="row">
+
+                        <!-- Employee Card -->
+                        <div class="col-xxl-12 col-md-12">
+                          <div class="card info-card employee-card-0">
+
+                            <div class="row user-profile-details">
+                              <div class="col-xl-6">
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Type of Visa</div>
+                                  <div class="col-lg-8 col-md-8">Student Visa</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">BRP reference</div>
+                                  <div class="col-lg-8 col-md-8">B5416216326</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Certificate number</div>
+                                  <div class="col-lg-8 col-md-8">XS125636</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Date CoS assigned</div>
+                                  <div class="col-lg-8 col-md-8">13th May 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Work Address</div>
+                                  <div class="col-lg-8 col-md-8">79 St Albans Rd, Watford, UK</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Job application date</div>
+                                  <div class="col-lg-8 col-md-8">5th Feb 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Job Title</div>
+                                  <div class="col-lg-8 col-md-8">Software Engineer</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Work start date</div>
+                                  <div class="col-lg-8 col-md-8">1st March 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Bank Account Number</div>
+                                  <div class="col-lg-8 col-md-8">1248 3495 5678</div>
+                                </div>
+
+
+                              </div>
+                              <div class="col-xl-6">
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">UK Entry Date</div>
+                                  <div class="col-lg-8 col-md-8">10th Jan 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">BRP Issue Date</div>
+                                  <div class="col-lg-8 col-md-8">15th Jan 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">BRP Expiry Date</div>
+                                  <div class="col-lg-8 col-md-8">15th Jan 2027</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">RTW Check Date</div>
+                                  <div class="col-lg-8 col-md-8">20th Jan 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label ">Work Location</div>
+                                  <div class="col-lg-8 col-md-8">Watford, UK</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">Offer Letter Date</div>
+                                  <div class="col-lg-8 col-md-8">5th Feb 2024</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">Gross Salary</div>
+                                  <div class="col-lg-8 col-md-8">£40,000 per annum</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">Work End Date</div>
+                                  <div class="col-lg-8 col-md-8">31st Dec 2026</div>
+                                </div>
+                                <div class="row">
+                                  <div class="col-lg-4 col-md-4 label">Sort Code</div>
+                                  <div class="col-lg-8 col-md-8">12-34-56</div>
+                                </div>
+
+                              </div>
+                            </div>
+
+                          </div>
+                        </div><!-- End Employee Card -->
+
+
+                      </div>
+
+                    </div>
+
+                  </div>
+                </section>
+              </div>
+              <!-- End Sponsorship -->
+
+              <div class="tab-pane fade" id="pills-doc" role="tabpanel" aria-labelledby="pills-doc-tab">
+                <section class="section">
+                  <div class="row">
+                    <div class="col-lg-12">
+
+                      <div class="card">
+                        <div class="card-body">
+                          <div class="d-flex justify-content-between flex-wrap align-content-center doc-pill-flex">
+                            <!-- <h5 class="card-title">All Documents</h5> -->
+
+                            <!-- <ul class="nav nav-pills file-folder" id="pills-tab" role="tablist">
+                                                <li class="nav-item" role="presentation">
+                                                  <button class="nav-link file-pill active" id="pills-file-tab" data-bs-toggle="pill"
+                                                    data-bs-target="#pills-file" type="button" role="tab" aria-controls="pills-file"
+                                                    aria-selected="true"><i class="mdi mdi-file-outline"></i></button>
+                                                </li>
+                                                <li class="nav-item" role="presentation">
+                                                  <button class="nav-link folder-pill" id="pills-folder-tab" data-bs-toggle="pill"
+                                                    data-bs-target="#pills-folder" type="button" role="tab" aria-controls="pills-folder"
+                                                    aria-selected="false" tabindex="-1"><i class="mdi mdi-folder-outline"></i></button>
+                                                </li>
+                                              </ul> -->
+                          </div>
+
+                          <div class="tab-content pt-2" id="myTabContent">
+                            <div class="tab-pane fade active show" id="pills-file" role="tabpanel"
+                              aria-labelledby="file-tab">
+
+                              <!-- file section -->
+                              <a href="upload-files.html" class="upload_btn">
+                                <button class="btn btn-primary upload-files-btn">Upload Files</button>
+                              </a>
+                              <br />
+
+                              <div style="">
+                                <!-- Table with stripped rows -->
+                                <table id="datatable" class="table table-bordered dt-responsive nowrap"
+                                  style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+
+                                  <thead>
+                                    <tr>
+                                      <th>
+                                        <b>File Name</b>
+                                      </th>
+                                      <th>File Size</th>
+                                      <th data-type="date" data-format="YYYY/DD/MM">Date Uploaded</th>
+                                      <th data-type="date" data-format="YYYY/DD/MM">Last Updated</th>
+                                      <th>Actions</th>
+                                    </tr>
+                                  </thead>
+
+                                  <tbody>
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/pdf.png" class="doc-type" alt="doc-type">Employee
+                                        Application</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a data-bs-toggle="modal" data-bs-target="#editfilename">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a>
+                                            <div class="delete" data-bs-toggle="modal" data-bs-target=".deletepopup">
+
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/folder.png" class="doc-type" alt="doc-type">Employee
+                                        Applications</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/folder.png" class="doc-type" alt="doc-type">Employee
+                                        Applications</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/folder.png" class="doc-type" alt="doc-type">Employee
+                                        Applications</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/word.png" class="doc-type" alt="doc-type">Employee
+                                        Application</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/pdf.png" class="doc-type" alt="doc-type">Employee
+                                        Application</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/word.png" class="doc-type" alt="doc-type">Employee
+                                        Application</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/pdf.png" class="doc-type" alt="doc-type">Employee
+                                        Application</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+
+
+                                    <!-- table row -->
+                                    <tr>
+                                      <td><img src="./assets/icons/pdf.png" class="doc-type" alt="doc-type">Employee
+                                        Application</td>
+                                      <td>220 KB</td>
+                                      <td>2005/02/11</td>
+                                      <td>an hour ago</td>
+                                      <td>
+                                        <div class="actions d-flex">
+                                          <a href="">
+                                            <div class="view">
+                                              <i class="mdi mdi-eye-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="edit">
+                                              <i class="mdi mdi-square-edit-outline"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="download">
+                                              <i class="mdi mdi-download"></i>
+                                            </div>
+                                          </a>
+
+                                          <a href="">
+                                            <div class="delete">
+                                              <i class="mdi mdi-delete-outline"></i>
+                                            </div>
+                                          </a>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <!-- end table row -->
+                                  </tbody>
+                                </table>
+                                <!-- End Table with stripped rows -->
+                              </div>
+                              <!-- end file section -->
+
+                            </div>
+
+                          </div>
+
+
+                          <!-- edit file name popup -->
+                          <div class="modal fade" id="editfilename" tabindex="-1" aria-hidden="true"
+                            style="display: none;">
+                            <div class="modal-dialog modal-dialog-centered">
+                              <div class="modal-content">
+                                <div class="modal-header">
+                                  <h5 class="modal-title">Rename File</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                  <input type="text" class="form-control" value="Employee Application">
+                                </div>
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                  <button type="button" class="btn btn-primary">Save changes</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- End edit file name popup -->
+
+
+                          <!-- edit folder name popup -->
+                          <div class="modal fade" id="editfoldername" tabindex="-1" aria-hidden="true"
+                            style="display: none;">
+                            <div class="modal-dialog modal-dialog-centered">
+                              <div class="modal-content">
+                                <div class="modal-header">
+                                  <h5 class="modal-title">Rename Folder</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                  <input type="text" class="form-control" value="Folder XY">
+                                </div>
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                  <button type="button" class="btn btn-primary">Save changes</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- End edit folder name popup -->
+
+                          <!-- assign child popup -->
+                          <div class="modal fade" id="assignchild" tabindex="-1" aria-hidden="true"
+                            style="display: none;">
+                            <div class="modal-dialog modal-dialog-centered">
+                              <div class="modal-content">
+                                <div class="modal-header">
+                                  <h5 class="modal-title">Assign Child</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                  <label for="inputName5" class="form-label">Select Child</label>
+                                  <select id="inputState" class="form-select">
+                                    <option selected="">Supun Rangana</option>
+                                    <option>Stephany Grim</option>
+                                    <option>Rose Caroline</option>
+                                  </select>
+                                </div>
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                  <button type="button" class="btn btn-primary">Save changes</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- End assign child popup -->
+
+                          <!-- assign child popup -->
+                          <div class="modal fade" id="addNewField" tabindex="-1" aria-hidden="true"
+                            style="display: none;">
+                            <div class="modal-dialog modal-dialog-centered">
+                              <div class="modal-content">
+                                <div class="modal-header">
+                                  <h5 class="modal-title">Add New Field</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                  <input class="form-control" type="text" value="" placeholder="Title">
+                                  <br />
+                                  <input class="form-control" type="text" value="" placeholder="Description">
+                                </div>
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                  <button type="button" class="btn btn-primary">Submit</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- End assign child popup -->
+
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <div class="tab-pane fade" id="pills-list" role="tabpanel" aria-labelledby="pills-list-tab">
+                <div class="row">
+                  <div class="col-lg-12">
+                    <div class="card">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between">
+                          <div style="width: 70%;margin-bottom: 20px;">
+                            <h4><b>Use this checklist to record and monitor your sponsored employees</b></h4>
+                            <p>By completing the checklist you may fulfil your sponsorship duties. This checklist
+                              outlines essential HR sponsor compliance requirements, spanning from recruitment and
+                              sponsorship through to employee termination.</p>
+                          </div>
+                          <div class="btn-list">
+                            <a href="edit-checklist.html">
+                              <button class="btn btn-primary edit-btn"><i
+                                  class="mdi mdi-square-edit-outline"></i>Edit</button>
+                            </a>
+                            <a href="add-checklist.html">
+                              <button class="btn btn-primary add-btn"><i
+                                  class="mdi mdi-plus-box-multiple-outline"></i>Add
+                                Item</button>
+                            </a>
+
+                          </div>
+                        </div>
+                        <div class="table-responsive">
+                          <table class="table mb-0 table-bordered">
+                            <thead>
+                              <tr>
+                                <th>#</th>
+                                <th>Description</th>
+                                <th style="text-align: center;">Tick Box</th>
+                                <th>Notes</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <th scope="row">1</th>
+                                <td>A screenshot, printout, or photocopy of the advert, or a record of the text of the
+                                  advert</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Proof of advertisement</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">2</th>
+                                <td>Information about where the job was advertised and for how long</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Include website address and duration</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">3</th>
+                                <td>A record of the number of people who applied for the job, and the number of people
+                                  shortlisted for interview or for other stages of the recruitment process</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Details of applicants and shortlisted candidates</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">4</th>
+                                <td>Completed Job Application Form</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Fully filled application form</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">5</th>
+                                <td>A copy or summary of interview notes for the successful candidate</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Evaluation of the selected candidate</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">6</th>
+                                <td>A list of common interview questions used for all candidates as part of your
+                                  selection process</td>
+                                <td style="text-align: center;"> <input type="checkbox"></td>
+                                <td>Standardized interview questions</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">7</th>
+                                <td>Brief notes on why the successful candidate was selected and why other candidates
+                                  were rejected</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Justification for hiring decision</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">8</th>
+                                <td>Information about any scoring or grading process you used to identify the successful
+                                  candidate</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Scoring criteria for selection</td>
+                              </tr>
+                              <tr>
+                                <th scope="row">9</th>
+                                <td>Migrant's CV</td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td></td>
+                              </tr>
+                              <tr>
+                                <th scope="row">10</th>
+                                <td>A degree or qualification/training certificate </td>
+                                <td style="text-align: center;"><input type="checkbox"></td>
+                                <td>Education and professional credentials</td>
+                              </tr>
+                            </tbody>
+                          </table>
+
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="pills-leave" role="tabpanel" aria-labelledby="pills-leave-tab">
+                <div class="row">
+                  <div class="col-lg-12">
+                    <div class="row">
+                      <div class="col-xl-3">
+                        <div class="card">
+                          <div class="card-body">
+
+                            <h4 class="header-title mb-0">Annual Leaves</h4>
+                            <div id="chartdiv"></div>
+
+                          </div>
+
+
+                        </div>
+                      </div>
+
+                      <div class="col-xl-3">
+                        <div class="card">
+                          <div class="card-body">
+
+                            <h4 class="header-title mb-0">Sick Leaves</h4>
+                            <div id="chartdiv2"></div>
+
+                          </div>
+
+
+                        </div>
+                      </div>
+
+                      <div class="col-xl-3">
+                        <div class="card">
+                          <div class="card-body">
+
+                            <h4 class="header-title mb-0">Maternity Leaves</h4>
+                            <div id="chartdiv3"></div>
+
+                          </div>
+
+
+                        </div>
+                      </div>
+
+
+                      <div class="col-xl-3">
+                        <div class="card">
+                          <div class="card-body">
+
+                            <div class="d-flex justify-content-between">
+                              <h4 class="header-title mb-2">No of Leaves Taken</h4>
+                              <select class="form-select leave-select" id="">
+                                <option value="">2020</option>
+                                <option value="">2021</option>
+                                <option selected value="">2022</option>
+                                <option value="">2023</option>
+                                <option value="">2024</option>
+                                <option value="">2025</option>
+                              </select>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                              <p class="leave-type-0">Annual Leaves</p>
+                              <p class="">1</p>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                              <p class="leave-type-0">Sick Leaves</p>
+                              <p class="">2</p>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                              <p class="leave-type-0">Maternity Leaves</p>
+                              <p class="">0</p>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                              <p class="leave-type-0">Unpaid Leaves</p>
+                              <p class="">0</p>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                              <p class="leave-type-0">Special Leaves</p>
+                              <p class="">0</p>
+                            </div>
+
+
+                          </div>
+
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+
+                <div class="row">
+                  <div class="col-xl-12">
+                    <div class="card">
+                      <div class="card-body table-body">
+                        <div class="d-flex justify-content-between table-filter-header">
+                          <h4 class="header-title mb-0">Leave List</h4>
+                          <div class="filter-btns d-flex">
+                            <select class="form-select" id="validationCustom03">
+                              <option selected disabled value="">Select Month</option>
+                              <option value="">January</option>
+                              <option value="">February</option>
+                            </select>
+
+                            <select class="form-select" id="validationCustom03">
+                              <option selected disabled value="">Leave Type</option>
+                              <option value="">Annual</option>
+                              <option value="">Sick</option>
+                              <option value="">Maternity</option>
+                            </select>
+
+                            <select class="form-select" id="validationCustom03">
+                              <option selected disabled value="">Select Status</option>
+                              <option value="">Approved</option>
+                              <option value="">Pending</option>
+                              <option value="">Rejected</option>
+                            </select>
+
+                            <select class="form-select" id="validationCustom03">
+                              <option selected disabled value="">Issued By</option>
+                              <option value="">Sahan Silva</option>
+                              <option value="">John Doe</option>
+                              <option value="">Marc James</option>
+                            </select>
+                          </div>
+                        </div>
+                        <table id="datatable" class="table table-bordered dt-responsive nowrap"
+                          style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+
+                          <thead>
+                            <tr>
+                              <th>Leave Type</th>
+                              <th>From</th>
+                              <th>To</th>
+                              <th>Duration(days)</th>
+                              <th>Requested Date</th>
+                              <th>Status</th>
+                              <th>Issued By</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Sick</td>
+                              <td>04/01/2025</td>
+                              <td>06/01/2025</td>
+                              <td>2</td>
+                              <td>02/01/2025</td>
+                              <td><span class="approved">Approved</span></td>
+                              <td>Supun Rangana</td>
+                            </tr>
+
+                            <tr>
+                              <td>Annual</td>
+                              <td>04/01/2025</td>
+                              <td>06/01/2025</td>
+                              <td>2</td>
+                              <td>02/01/2025</td>
+                              <td><span class="rejected">Rejected</span></td>
+                              <td>Supun Rangana</td>
+                            </tr>
+
+                            <tr>
+                              <td>Unpaid</td>
+                              <td>04/01/2025</td>
+                              <td>06/01/2025</td>
+                              <td>2</td>
+                              <td>02/01/2025</td>
+                              <td><span class="rejected">Rejected</span></td>
+                              <td>Supun Rangana</td>
+                            </tr>
+
+                            <tr>
+                              <td>Annual</td>
+                              <td>04/01/2025</td>
+                              <td>06/01/2025</td>
+                              <td>2</td>
+                              <td>02/01/2025</td>
+                              <td><span class="pending">Pending</span></td>
+                              <td>Supun Rangana</td>
+                            </tr>
+
+
+
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="tab-pane fade" id="pills-work-hour" role="tabpanel" aria-labelledby="pills-work-hour-tab">
+
+                <div class="row">
+                  <div class="col-xl-4">
+
+                    <div class="card">
+                      <div class="card-body date-time-card">
+                        <div class="d-flex justify-content-between today-date-time">
+                          <p class="emp-today-date"></p>
+                          <p class="emp-today-time"></p>
+                        </div>
+
+                        <div class="p-4 mb-2">
+                          <!-- Employee Times -->
+                          <div class="d-flex justify-content-around">
+                            <p id="clockInTime" class="text-center clockInTime">
+                              Clock In<br /> <span id="empClockIn" class="empClockIn">9:25 AM</span>
+                            </p>
+                            <p id="clockOutTime" class="text-center clockOutTime">
+                              Clock Out <br /><span id="empClockOut" class="empClockOut">5:25 PM</span>
+                            </p>
+                          </div>
+
+
+                          <!-- Clock Out Button (for employee) -->
+                          <button id="clockOutBtn" class="clock-out-btn text-center">
+                            Clock Out
+                          </button>
+
+                          <hr />
+
+                          <!-- Admin Section -->
+                          <div class="admin-edit mt-3" id="timeEdit" style="display: none;">
+                            <div class="d-flex justify-content-around">
+                              <div>
+                                <label for="adminClockIn">Clock In</label>
+                                <input type="time" id="adminClockIn" class="form-control" />
+                              </div>
+                              <div>
+                                <label for="adminClockOut">Clock Out</label>
+                                <input type="time" id="adminClockOut" class="form-control" />
+                              </div>
+                            </div>
+                            <button id="saveTimesBtn" class="btn btn-primary btn-sm mt-3 w-100">
+                              Save Changes
+                            </button>
+                          </div>
+
+                          <!-- Action buttons -->
+                          <div class="d-flex justify-content-center gap-2 mt-3">
+                            <button id="editBtn" class="btn btn-warning btn-sm editBtn">Edit</button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-xl-8 ">
+                    <div class="row flex-fill">
+
+                      <div class="col-xl-3 col-md-6">
+                        <div class="card">
+                          <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                              <span
+                                class="avatar avatar-sm bg-primary me-3 d-flex align-items-center justify-center br-1">
+                                <i class="mdi mdi-clock-fast text-white fs-20"></i>
+                              </span>
+                              <div>
+                                <h2 class="mb-1 fw-bold text-right">10.1</h2>
+                                <div class="d-flex align-items-center flex-end">
+                                  <span class="font-size-14 text-gray-5">/</span>
+                                  <span class="font-size-14 text-gray-5 ms-1">40</span>
+                                </div>
+                              </div>
+                            </div>
+                            <p class="fw-medium text-truncate mt-1 mb-0">Total Hours Week</p>
+
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-xl-3 col-md-6">
+                        <div class="card">
+                          <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                              <span class="avatar avatar-sm bg-info me-3 d-flex align-items-center justify-center br-1">
+                                <i class="mdi mdi-calendar-clock text-white fs-20"></i>
+                              </span>
+                              <div>
+                                <h2 class="mb-1 fw-bold text-right">75.83</h2>
+                                <div class="d-flex align-items-center flex-end">
+                                  <span class="font-size-14 text-gray-5">/</span>
+                                  <span class="font-size-14 text-gray-5 ms-1">98</span>
+                                </div>
+                              </div>
+                            </div>
+                            <p class="fw-medium text-truncate mt-1 mb-0">Total Hours Month</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-md-6 d-none d-sm-block">
+                        <div class="card">
+                          <div class="card-body">
+
+                            <h4 class="header-title mb-4">Geolocation </h4>
+
+                            <!-- <div id="gmaps-markers" class="gmaps" style="height: 230px;"></div> -->
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+
+                    <div class="row flex-fill">
+
+
+
+                    </div>
+
+
+                  </div>
+
+                </div>
+
+                <div class="row">
+                  <div class="col-xl-12">
+                    <div class="card">
+                      <div class="card-body table-body">
+                        <div class="d-flex justify-content-between table-filter-header">
+                          <h4 class="header-title mb-0">Working Hours</h4>
+                          <div class="filter-btns d-flex">
+                            <select class="form-select" id="validationCustom03">
+                              <option selected disabled value="">Last Week</option>>
+                              <option value="">Last Month</option>
+                              <option value="">Last Year</option>
+                              <option value="">Current Week</option>
+                              <option value="">Current Month</option>
+
+                            </select>
+
+
+                          </div>
+                        </div>
+                        <table id="datatable" class="table table-bordered dt-responsive nowrap"
+                          style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+
+                          <thead>
+                            <tr>
+                              <th>Date</th>
+                              <th>Clock In</th>
+                              <th>Clock Out</th>
+                              <th>Break</th>
+                              <th>Working Hours</th>
+                              <th>Overtime</th>
+                              <th>Status</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>04/01/2025</td>
+                              <td>09:00 AM</td>
+                              <td>05:00 PM</td>
+                              <td>00:00:00</td>
+                              <td>09:00:00</td>
+                              <td>01:00:00</td>
+                              <td><span class="approved">Present</span></td>
+                            </tr>
+
+                            <tr>
+                              <td>04/01/2025</td>
+                              <td>09:00 AM</td>
+                              <td>05:00 PM</td>
+                              <td>00:00:00</td>
+                              <td>09:00:00</td>
+                              <td>01:00:00</td>
+                              <td><span class="pending">Half Day</span></td>
+                            </tr>
+
+                            <tr>
+                              <td>04/01/2025</td>
+                              <td>09:00 AM</td>
+                              <td>05:00 PM</td>
+                              <td>00:00:00</td>
+                              <td>09:00:00</td>
+                              <td>01:00:00</td>
+                              <td><span class="approved">Present</span></td>
+                            </tr>
+
+                            <tr>
+                              <td>04/01/2025</td>
+                              <td>09:00 AM</td>
+                              <td>05:00 PM</td>
+                              <td>00:00:00</td>
+                              <td>09:00:00</td>
+                              <td>01:00:00</td>
+                              <td><span class="rejected">Absent</span></td>
+                            </tr>
+
+
+
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="tab-pane fade" id="pills-payroll" role="tabpanel" aria-labelledby="pills-payroll-tab">
+
+                <div class="row">
+                  <div class="col-xl-2">
+
+                    <div class="">
+                      <div class="d-flex justify-content-center gap-2 mt-3">
+                        <button id="editBtn" class="btn btn-warning btn-sm editBtn" data-bs-toggle="tooltip"
+                          data-bs-placement="top" title="If you edit, Payroll tab will change">
+                          Edit <i class="bi bi-lock-fill"></i>
+                        </button>
+                      </div>
+
+                    </div>
+                  </div>
+
+                  <div class="col-xl-7 ">
+                    <div class="row flex-fill">
+
+                      <div class="col-xl-3 col-md-6">
+                        <div class="card">
+                          <div class="card-body p-30">
+                            <div class="d-flex justify-content-between">
+                              <span
+                                class="avatar avatar-sm bg-primary me-3 d-flex align-items-center justify-center br-1">
+                                <i class="mdi mdi-clock-fast text-white fs-20"></i>
+                              </span>
+                              <div>
+                                <h2 class="mb-1 fw-bold text-right">£800</h2>
+
+                              </div>
+                            </div>
+                            <p class="fw-medium mt-4 mb-0">Employee Total Weekly Pay</p>
+
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-xl-3 col-md-6">
+                        <div class="card">
+                          <div class="card-body p-30">
+                            <div class="d-flex justify-content-between">
+                              <span class="avatar avatar-sm bg-info me-3 d-flex align-items-center justify-center br-1">
+                                <i class="mdi mdi-calendar-clock text-white fs-20"></i>
+                              </span>
+                              <div>
+                                <h2 class="mb-1 fw-bold text-right">£2000</h2>
+
+                              </div>
+                            </div>
+                            <p class="fw-medium mt-4 mb-0">Employee Total Monthly Pay</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-xl-6 col-md-6">
+                        <div class="card trigger-card">
+                          <div class="card-body warning position-relative">
+
+                            <!-- Close Button -->
+                            <button type="button" class="btn-close trigger-close"></button>
+
+                            <!-- Message -->
+                            <h5 class=" fw-semibold mb-2">
+                              <i class="bi bi-exclamation-triangle-fill"></i> Possible CoS Salary Risk
+                            </h5>
+
+                            <p class="mb-3 trigger-text">
+                              This employee total weekly pay is below the CoS Salary.
+                              Reviewing this early to prevent compliance issues.
+                            </p>
+
+                            <!-- CTA -->
+                            <div class="">
+                              <button class="btn btn-danger trigger-btn">
+                                Take Action Now →
+                              </button>
+                            </div>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div class="col-xl-3">
+                    <div class="card compliance-card">
+                      <div class="card-body table-body">
+
+                        <div class="trigger-item">
+                          <div class="trigger-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+                          <div class="trigger-text">Calculations of hours done per week according to the CoS</div>
+                        </div>
+
+                        <div class="trigger-item">
+                          <div class="trigger-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+                          <div class="trigger-text">52 weeks in a year</div>
+                        </div>
+
+                        <div class="trigger-item mb-0">
+                          <div class="trigger-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+                          <div class="trigger-text">Minimum wage is £12.21</div>
+                        </div>
+                        <br>
+                        <p>As of Feb’ 2026</p>
+
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+
+
+                <div class="row mt-3">
+                  <div class="col-xl-12">
+                    <div class="mb-4">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+                          <h4 class="header-title mb-0">Payroll Analytics</h4>
+                          <div class="d-flex gap-2 mt-2 mt-sm-0">
+                            <select class="form-select" style="width:auto">
+                              <option selected>Monthly</option>
+                              <option>Quarter</option>
+                              <option>Six-months</option>
+                              <option>Annual</option>
+                            </select>
+                            <select class="form-select" style="width:auto">
+                              <option selected>2026</option>
+                              <option>2025</option>
+                              <option>2024</option>
+                            </select>
+                          </div>
+                        </div>
+
+                        <div class="row mt-3">
+                          <!-- Graph 1: Pay Composition -->
+                          <div class="col-xl-4">
+                            <div class="card mb-0">
+                              <div class="card-body">
+                                <h5 class="mb-3"><b>Monthly Pay Composition</b></h5>
+                                <div id="payrollChart1" style="height:240px;"></div>
+
+
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Graph 2: CoS vs Actual -->
+                          <div class="col-xl-4">                           
+                            <div class="card-gauge">
+                              <div class="title"> Weekly Salary is <span id="statusText">Below</span> CoS Salary </div>
+                              <div class="gauge-wrap">
+                                <canvas id="gaugeChart"></canvas>
+                                <div class="scale-label min-label">£0</div>
+                                <div class="scale-label max-label" id="maxLabel"></div>
+                                <div class="center-text">
+                                  <div>
+                                    <span class="salary" id="displaySalary"></span>
+                                    <span class="per">/week</span>
+                                  </div>
+                                  <div class="mt-2">
+                                    <span class="badge-warning" id="badgeText"></span>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="details">
+                                <div class="d-flex justify-content-between mb-3">
+                                  <span>Salary according to CoS Requirement</span>
+                                  <span id="cosSalary"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-3">
+                                  <span>Employee Salary</span>
+                                  <span id="employeeSalary"></span>
+                                </div>
+                                <div class="d-flex justify-content-between" id="salarydifferenceWrapper">
+                                  <span id="salaryDiffText"></span>
+                                  <span id="salarydifference"></span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- Graph 3: Monthly Pay Trend -->
+                          <div class="col-xl-4">
+                            <div class="card mb-0">
+                              <div class="card-body">
+                                <h5 class="mb-3"><b>Monthly Pay Trend</b></h5>
+                                <div id="payrollChart3" style="height:240px;"></div>
+
+                                <div class="mt-3">
+                                  <small class="text-muted">Financial year: Apr → Mar</small>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div> <!-- row -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div> <!-- container-fluid -->
+    </div>
+    <!-- End Page-content -->
+
+    <div class="modal fade deletepopup" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered text-center">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+
+            </button>
+          </div>
+          <div class="modal-body" style="color: black;">
+            <i class="mdi mdi-delete-outline"></i>
+            <h3>Are you sure?</h3>
+            <p>Do you really want to delete this file? This process cannot be undone.</p>
+            <div>
+              <button type="button" class="btn-primary btn-cancel" data-bs-dismiss="modal"
+                aria-label="Close">Cancel</button>
+              <button type="button" class="btn-primary btn-delete">Delete</button>
+            </div>
+          </div>
+        </div><!-- /.modal-content -->
+      </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <footer class="footer">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-sm-6">
+          </div>
+          <div class="col-sm-6">
+            <div class="text-sm-end d-none d-sm-block">
+              <script>document.write(new Date().getFullYear())</script> © IRS Limited.
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <!-- end main content-->
+
+  </div>
+  <!-- END layout-wrapper -->
+
+  <!-- Right Sidebar -->
+  <div class="right-bar">
+    <div data-simplebar class="h-100">
+      <div class="rightbar-title d-flex align-items-center px-3 py-4">
+
+        <h5 class="m-0 me-2">Settings</h5>
+
+        <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+          <i class="mdi mdi-close noti-icon"></i>
+        </a>
+      </div>
+
+      <!-- Settings -->
+      <hr class="mt-0" />
+      <h6 class="text-center mb-0">Choose Layouts</h6>
+
+      <div class="p-4">
+        <div class="mb-2">
+          <img src="assets/images/layouts/layout-1.jpg" class="img-fluid img-thumbnail" alt="layout-1">
+        </div>
+
+        <div class="form-check form-switch mb-3">
+          <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+          <label class="form-check-label" for="light-mode-switch">Light Mode</label>
+        </div>
+
+        <div class="mb-2">
+          <img src="assets/images/layouts/layout-2.jpg" class="img-fluid img-thumbnail" alt="layout-2">
+        </div>
+        <div class="form-check form-switch mb-3">
+          <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch"
+            data-bsStyle="assets/css/bootstrap-dark.min.css" data-appStyle="assets/css/app-dark.min.css">
+          <label class="form-check-label" for="dark-mode-switch">Dark Mode</label>
+        </div>
+
+        <div class="mb-2">
+          <img src="assets/images/layouts/layout-3.jpg" class="img-fluid img-thumbnail" alt="layout-3">
+        </div>
+        <div class="form-check form-switch mb-5">
+          <input class="form-check-input theme-choice" type="checkbox" id="rtl-mode-switch"
+            data-appStyle="assets/css/app-rtl.min.css">
+          <label class="form-check-label" for="rtl-mode-switch">RTL Mode</label>
+        </div>
+
+
+      </div>
+
+    </div> <!-- end slimscroll-menu-->
+  </div>
+  <!-- /Right-bar -->
+
+  <!-- Right bar overlay-->
+  <div class="rightbar-overlay"></div>
+
+  <!-- google maps api -->
+  <script src="https://maps.google.com/maps/api/js?key=AIzaSyCtSAR45TFgZjOs4nBFFZnII-6mMHLfSYI&loading=async"></script>
+
+  <!-- Gmaps file -->
+  <script src="assets/libs/gmaps/gmaps.min.js"></script>
+
+  <!-- demo codes -->
+  <script src="assets/js/pages/gmaps.init.js"></script>
+
+  <!-- JAVASCRIPT -->
+  <script src="assets/libs/jquery/jquery.min.js"></script>
+  <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/libs/metismenu/metisMenu.min.js"></script>
+  <script src="assets/libs/simplebar/simplebar.min.js"></script>
+  <script src="assets/libs/node-waves/waves.min.js"></script>
+
+  <!-- apexcharts -->
+  <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+
+  <!-- Plugins js-->
+  <script src="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js"></script>
+  <script src="assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-world-mill-en.js"></script>
+
+  <script src="assets/js/pages/dashboard.init.js"></script>
+
+
+
+  <!-- Chart JS -->
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.0/Chart.js'></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
+  <!-- Annotation Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.1.0"></script>
+
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+  <!-- Custom JS -->
+
+  <!-- Required datatable js -->
+  <script src="assets/libs/datatables.net/js/jquery.dataTables.min.js"></script>
+  <script src="assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
+  <!-- Buttons examples -->
+  <script src="assets/libs/datatables.net-buttons/js/dataTables.buttons.min.js"></script>
+  <script src="assets/libs/datatables.net-buttons-bs4/js/buttons.bootstrap4.min.js"></script>
+  <script src="assets/libs/jszip/jszip.min.js"></script>
+  <script src="assets/libs/pdfmake/build/pdfmake.min.js"></script>
+  <script src="assets/libs/pdfmake/build/vfs_fonts.js"></script>
+  <script src="assets/libs/datatables.net-buttons/js/buttons.html5.min.js"></script>
+  <script src="assets/libs/datatables.net-buttons/js/buttons.print.min.js"></script>
+  <script src="assets/libs/datatables.net-buttons/js/buttons.colVis.min.js"></script>
+  <!-- Responsive examples -->
+  <script src="assets/libs/datatables.net-responsive/js/dataTables.responsive.min.js"></script>
+  <script src="assets/libs/datatables.net-responsive-bs4/js/responsive.bootstrap4.min.js"></script>
+
+  <!-- Datatable init js -->
+  <script src="assets/js/pages/datatables.init.js"></script>
+
+
+  <script src="assets/js/app.js"></script>
+
+  <script src="assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js"></script>
+  <script src="assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-world-mill-en.js"></script>
+
+  <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/percent.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>
+<!-- FusionCharts Core -->
+<script src="https://cdn.fusioncharts.com/fusioncharts/latest/fusioncharts.js"></script>
+
+<!-- FusionCharts Theme -->
+<script src="https://cdn.fusioncharts.com/fusioncharts/latest/themes/fusioncharts.theme.candy.js"></script>
+
+  <script>
+    const editBtn = document.getElementById("editBtn");
+    const saveBtn = document.getElementById("saveTimesBtn");
+    const timeDisplay = document.getElementById("timeDisplay");
+    const timeEdit = document.getElementById("timeEdit");
+
+    document.getElementById("editBtn").addEventListener("click", () => {
+      //timeDisplay.style.display = "none";
+      timeEdit.style.display = "block";
+      editBtn.style.display = "none";
+    });
+
+    saveBtn.addEventListener("click", () => {
+      const newClockIn = document.getElementById("adminClockIn").value;
+      const newClockOut = document.getElementById("adminClockOut").value;
+
+      if (newClockIn) document.getElementById("empClockIn").textContent = newClockIn;
+      if (newClockOut) document.getElementById("empClockOut").textContent = newClockOut;
+
+      // Calculate production time
+      if (newClockIn && newClockOut) {
+        const inTime = new Date(`1970-01-01T${newClockIn}:00`);
+        const outTime = new Date(`1970-01-01T${newClockOut}:00`);
+        let diff = (outTime - inTime) / (1000 * 60 * 60);
+        if (diff < 0) diff += 24; // handle overnight shifts
+        document.getElementById("empProduction").textContent = diff.toFixed(2) + " hrs";
+      }
+
+      // Switch back to display mode
+      timeDisplay.style.display = "flex";
+      timeEdit.style.display = "none";
+      editBtn.style.display = "inline-block";
+    });
+  </script>
+
+  <!-- <script>
+  document.getElementById("saveTimesBtn").addEventListener("click", () => {
+    const adminClockIn = document.getElementById("adminClockIn").value;
+    const adminClockOut = document.getElementById("adminClockOut").value;
+
+    if (adminClockIn) {
+      document.getElementById("empClockIn").textContent = adminClockIn;
+    }
+    if (adminClockOut) {
+      document.getElementById("empClockOut").textContent = adminClockOut;
+    }
+
+    if (adminClockIn && adminClockOut) {
+      const inTime = new Date(`1970-01-01T${adminClockIn}:00`);
+      const outTime = new Date(`1970-01-01T${adminClockOut}:00`);
+      let diff = (outTime - inTime) / (1000 * 60 * 60);
+      if (diff < 0) diff += 24; // handle overnight shifts
+      document.getElementById("empProduction").textContent =
+        diff.toFixed(2) + " hrs";
+    }
+  });
+</script> -->
+
+  <!-- <script>
+    function initMap() {
+      // Example location (Colombo, Sri Lanka)
+      const location = { lat: 6.9271, lng: 79.8612 };
+
+      // Create map
+      const map = new google.maps.Map(document.getElementById("gmaps-markers"), {
+        zoom: 12,
+        center: location,
+      });
+
+      // Add marker
+      new google.maps.Marker({
+        position: location,
+        map: map,
+        title: "Hello from Colombo!",
+      });
+    }
+
+    // Initialize map when page loads
+    window.onload = initMap;
+  </script> -->
+
+
+  <!-- Chart code -->
+  <script>
+    // Function to create chart
+    function createChart(chartId, data) {
+      var root = am5.Root.new(chartId);
+      root._logo.dispose();
+      root.setThemes([
+        am5themes_Animated.new(root)
+      ]);
+
+      var chart = root.container.children.push(
+        am5percent.PieChart.new(root, {
+          layout: root.verticalLayout,
+          innerRadius: am5.percent(60)
+        })
+      );
+
+      // Create series
+      var series = chart.series.push(
+        am5percent.PieSeries.new(root, {
+          name: "Series",
+          valueField: "value",
+          categoryField: "category",
+          alignLabels: false,
+          legendLabelText: "{category}",
+          legendValueText: "{value}"
+        })
+      );
+
+      series.slices.template.setAll({
+        templateField: "sliceSettings"
+      });
+
+      series.labels.template.set("forceHidden", true);
+      series.slices.template.set("tooltipText", "{category}: {value}");
+
+      series.data.setAll(data);
+
+      // Add legend
+      var legend = chart.children.push(am5.Legend.new(root, {
+        centerX: am5.percent(45),
+        x: am5.percent(50),
+        layout: root.horizontalLayout
+      }));
+
+      legend.data.setAll(series.dataItems);
+    }
+
+    // Define data for the first chart (Annual Leaves)
+    var data1 = [{
+      category: "Used",
+      value: 4,
+      sliceSettings: {
+        fill: am5.color(0xdc625f),
+        stroke: am5.color(0xdc625f)
+      }
+    }, {
+      category: "Remaining",
+      value: 16,
+      sliceSettings: {
+        fill: am5.color(0xfbebeb),
+        stroke: am5.color(0xfbebeb)
+      }
+    }];
+
+    // Define data for the second chart (Sick Leaves)
+    var data2 = [{
+      category: "Used",
+      value: 8,
+      sliceSettings: {
+        fill: am5.color(0x4ba565),
+        stroke: am5.color(0x4ba565)
+      }
+    }
+      // , {
+      //   category: "Remaining",
+      //   value: 2,
+      //   sliceSettings: {
+      //     fill: am5.color(0xeaf5ed),
+      //     stroke: am5.color(0xeaf5ed)
+      //   }
+      // }
+    ];
+
+
+    // Define data for the second chart (Maternity Leaves)
+    var data3 = [{
+      category: "Used",
+      value: 10,
+      sliceSettings: {
+        fill: am5.color(0xf5ad34),
+        stroke: am5.color(0xf5ad34)
+      }
+    }];
+
+    // Create both charts
+    createChart("chartdiv", data1);
+    createChart("chartdiv2", data2);
+    createChart("chartdiv3", data3);
+  </script>
+
+  <script>
+    // Re-use your existing createChart() function for donuts.
+    // We'll add 3 charts:
+    // 1) Donut: Pay composition
+    // 2) Donut: CoS vs Actual (simple 2-part donut)
+    // 3) Line chart: Monthly pay trend (amCharts 5 XY)
+
+    // ---------- Graph 1: Pay Composition (Donut) ----------
+    var payrollData1 = [
+      {
+        category: "Basic Pay",
+        value: 1900,
+        sliceSettings: { fill: am5.color(0x2c7be5), stroke: am5.color(0x2c7be5) }
+      },
+      {
+        category: "Overtime",
+        value: 250,
+        sliceSettings: { fill: am5.color(0xf5ad34), stroke: am5.color(0xf5ad34) }
+      },
+      {
+        category: "Bonus",
+        value: 200,
+        sliceSettings: { fill: am5.color(0x4ba565), stroke: am5.color(0x4ba565) }
+      }
+    ];
+
+    // ---------- Graph 2: CoS vs Actual (Donut) ----------
+    // Example: CoS required £26,200 vs Actual £25,050 (gap shown)
+    var cosRequired = 26200;
+    var actualPay = 25050;
+    var gap = Math.max(cosRequired - actualPay, 0);
+
+    var payrollData2 = [
+      {
+        category: "Actual Pay",
+        value: actualPay,
+        sliceSettings: { fill: am5.color(0x4ba565), stroke: am5.color(0x4ba565) }
+      },
+      {
+        category: "Salary Shortfall to CoS Requirement",
+        value: gap,
+        sliceSettings: { fill: am5.color(0xfbebeb), stroke: am5.color(0xfbebeb) }
+      }
+
+    ];
+
+    // ---------- Graph 3: Monthly Pay Trend (Line) ----------
+    function createPayrollLineChart(chartId, data) {
+      var root = am5.Root.new(chartId);
+      root._logo.dispose();
+      root.setThemes([am5themes_Animated.new(root)]);
+
+      var chart = root.container.children.push(
+        am5xy.XYChart.new(root, {
+          panX: false,
+          panY: false,
+          wheelX: "none",
+          wheelY: "none",
+          layout: root.verticalLayout
+        })
+      );
+
+      var xRenderer = am5xy.AxisRendererX.new(root, { minGridDistance: 30 });
+      xRenderer.labels.template.setAll({ rotation: 0, centerY: am5.p50, centerX: am5.p50 });
+
+      var xAxis = chart.xAxes.push(
+        am5xy.CategoryAxis.new(root, {
+          categoryField: "month",
+          renderer: xRenderer
+        })
+      );
+
+      var yAxis = chart.yAxes.push(
+        am5xy.ValueAxis.new(root, {
+          renderer: am5xy.AxisRendererY.new(root, {})
+        })
+      );
+
+      var series = chart.series.push(
+        am5xy.LineSeries.new(root, {
+          name: "Total Pay",
+          xAxis: xAxis,
+          yAxis: yAxis,
+          valueYField: "value",
+          categoryXField: "month",
+          tooltip: am5.Tooltip.new(root, {
+            labelText: "{categoryX}: £{valueY}"
+          })
+        })
+      );
+
+      series.strokes.template.setAll({ strokeWidth: 3 });
+      series.bullets.push(function () {
+        return am5.Bullet.new(root, {
+          sprite: am5.Circle.new(root, { radius: 4 })
+        });
+      });
+
+      xAxis.data.setAll(data);
+      series.data.setAll(data);
+
+      chart.set("cursor", am5xy.XYCursor.new(root, { behavior: "none" }));
+    }
+
+    // Example trend data (Apr → Sep)
+    var payrollTrendData = [
+      { month: "Apr", value: 2200 },
+      { month: "May", value: 2054 },
+      { month: "Jun", value: 2300 },
+      { month: "Jul", value: 2350 },
+      { month: "Aug", value: 2400 },
+      { month: "Sep", value: 2450 }
+    ];
+
+    // ---------- Render all 3 charts inside Payroll tab ----------
+    // IMPORTANT: To avoid rendering when tab is hidden, render on tab show.
+    document.addEventListener("DOMContentLoaded", function () {
+      var payrollTabBtn = document.getElementById("pills-payroll-tab");
+      var chartsRendered = false;
+
+      function renderPayrollCharts() {
+        if (chartsRendered) return;
+        chartsRendered = true;
+
+        // Donuts use your existing function
+        createChart("payrollChart1", payrollData1);
+        createChart("payrollChart2", payrollData2);
+
+        // Line chart
+        createPayrollLineChart("payrollChart3", payrollTrendData);
+      }
+
+      // If user opens Payroll tab
+      payrollTabBtn.addEventListener("shown.bs.tab", function () {
+        renderPayrollCharts();
+      });
+
+      // If Payroll tab is default active somehow
+      if (payrollTabBtn.classList.contains("active")) {
+        renderPayrollCharts();
+      }
+    });
+  </script>
+
+  <!-- ✅ Add this amCharts dependency for XY charts (ONLY ONCE) -->
+  <script src="https://cdn.amcharts.com/lib/5/xy.js"></script>
+
+  <script>
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    const tooltipList = [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el))
+
+    document.querySelectorAll(".trigger-close").forEach(btn => {
+      btn.addEventListener("click", function () {
+        this.closest(".col-xl-5").style.display = "none";
+      });
+    });
+
+  </script>
+
+<!-- gauge chart -->
+<script>
+  const employeeSalary = 300; // Example employee salary
+  const cosSalary = 481;      // CoS requirement
+
+  // Determine if shortfall or excess
+  const isShortfall = employeeSalary < cosSalary;
+  const statusText = isShortfall ? 'Below' : 'Above';
+  const badgeText = isShortfall ? '⚠️ Below CoS Salary' : '✅ Above CoS Salary';
+  const salaryDifference = Math.abs(employeeSalary - cosSalary);
+
+  // Max value of the gauge
+  const maxValue = Math.max(employeeSalary, cosSalary);
+
+  // Prepare dataset for the gauge
+  let datasetsData;
+  let datasetsColor;
+
+  if (isShortfall) {
+    // Employee below CoS: orange up to employee salary, red for shortfall
+    datasetsData = [employeeSalary, cosSalary - employeeSalary, maxValue - cosSalary];
+    datasetsColor = ['#ff9f43', '#FF0000', '#e0e0e0'];
+  } else {
+    // Employee above CoS: orange up to CoS, green for excess
+    datasetsData = [cosSalary, employeeSalary - cosSalary, maxValue - employeeSalary];
+    datasetsColor = ['#ff9f43', '#28a745', '#e0e0e0'];
+  }
+
+  // Calculate percentage for needle
+  const percent = Math.min(employeeSalary / maxValue * 100, 100);
+
+  // Needle Plugin
+  const needlePlugin = {
+    id: 'needle',
+    afterDatasetDraw(chart, args) {
+      const { ctx } = chart;
+      const meta = args.meta.data[0];
+      const x = meta.x;
+      const y = meta.y;
+      const angle = Math.PI + (percent / 100 * Math.PI); // semicircle
+      const needleLength = 120;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(angle);
+
+      // Draw needle
+      ctx.beginPath();
+      ctx.moveTo(0, -5);
+      ctx.lineTo(needleLength, 0);
+      ctx.lineTo(0, 5);
+      ctx.fillStyle = "#2f3440";
+      ctx.fill();
+
+      // Needle base
+      ctx.beginPath();
+      ctx.arc(0, 0, 10, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+  };
+
+  // Create gauge
+  new Chart(document.getElementById('gaugeChart'), {
+    type: 'doughnut',
+    data: {
+      datasets: [{
+        data: datasetsData,
+        backgroundColor: datasetsColor,
+        borderWidth: 0,
+        cutout: '70%'
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: { legend: { display: false } },
+      rotation: -90,
+      circumference: 180
+    },
+    plugins: [needlePlugin]
+  });
+
+  // Update text elements
+  document.getElementById('employeeSalary').textContent = '£' + employeeSalary;
+  document.getElementById('cosSalary').textContent = '£' + cosSalary;
+  document.getElementById('salarydifference').textContent = '£' + salaryDifference;
+  document.getElementById('salaryDiffText').textContent = isShortfall ? 'Salary Shortfall' : 'Salary Excess';
+  document.getElementById('statusText').textContent = statusText;
+  document.getElementById('badgeText').textContent = badgeText;
+  document.getElementById('displaySalary').textContent = '£' + employeeSalary;
+  document.getElementById('maxLabel').textContent = '£' + maxValue;
+</script>
+
+</body>
+
+</html>

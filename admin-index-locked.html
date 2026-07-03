@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+
+    <meta charset="utf-8" />
+    <title>Dashboard | IRS HR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesdesign" name="author" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png">
+
+
+    <!-- Bootstrap Css -->
+    <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css" />
+    <!-- Icons Css -->
+    <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+    <!-- App Css-->
+    <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+    <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+
+
+</head>
+
+
+<body>
+
+    <!-- popup -->
+    <div class="modal fade" id="welcomeModal" tabindex="-1" aria-labelledby="welcomeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+
+            <div class="modal-content" style="border-radius: 0; border: none;">
+                <div class="row g-0 mobile-popup">
+                    <!-- Left Side - Image -->
+
+                    <div class="col-md-5">
+                        <a href="https://irshr.co.uk/pricing.html">
+                            <div
+                                style="background: url('assets/images/popup.png') bottom center/cover no-repeat; min-height: 500px;height: 100%;">
+                            </div>
+                        </a>
+
+                    </div>
+
+
+                    <!-- Right Side - Text Content -->
+                    <div class="col-md-7 bg-white p-5">
+                        <button type="button" class="btn-close float-end" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                        <h3 class="mb-3">Welcome, &lt;First Name&gt;,</h3>
+                        <p class="lead">Thanks for Registering—You’re Almost There!</p>
+                        <button class="btn-cta"><a href="">Complete your payment to start your IRS HR subscription</a></button>
+
+                        <h5>Unlock the full power of IRS HR subscription:</h5>
+                        <ul class="mb-4">
+                            <li>Streamlined Employee Management - sponsored & non-sponsored</li>
+                            <li>Real-time Attendance & Monitoring</li>
+                            <li>Visa tracking</li>
+                            <li>Employee documentation</li>
+                            <li>And, a lot more..</li>
+                        </ul>
+
+                        <div>
+                        <h5>Start your Subscription</h5>
+                        <h6>Explore IRS HR plans and pricing</h6>
+                        <button class="btn-cta"><a href="">Click to secure your 50% Discount for 6 months</a></button>
+
+                        </div>
+
+                        <p class="mb-3"><strong>Got Questions?</strong> <a href="/faqs"
+                                class="text-decoration-underline">Read our FAQs</a></p>
+
+                        <div class="alert alert-warning mt-4">
+                            <strong>14 Day Trial:</strong> Try IRS HR for 14 days and if not satisfied, we will refund
+                            you the full amount. That’s our money-back guarantee.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- end popup -->
+
+    <!-- Begin page -->
+    <div id="layout-wrapper">
+
+        <header id="page-topbar">
+            <div class="navbar-header">
+                <div class="d-flex">
+
+                    <!-- LOGO -->
+                    <div class="navbar-brand-box">
+                        <a href="admin-index.html" class="logo logo-dark">
+                            <span class="logo-sm">
+                                <img src="assets/images/logo-dark.png" alt="" height="28">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/logo-dark.png" alt="" height="70">
+                            </span>
+                        </a>
+
+                        <a href="admin-index.html" class="logo logo-light">
+                            <span class="logo-sm">
+                                <img src="assets/images/logo-dark.png" alt="" height="22">
+                            </span>
+                            <span class="logo-lg">
+                                <img src="assets/images/logo-light.png" alt="" height="20">
+                            </span>
+                        </a>
+                    </div>
+
+                    <button type="button" class="btn btn-sm px-3 font-size-24 header-item waves-effect"
+                        id="vertical-menu-btn">
+                        <i class="mdi mdi-menu"></i>
+                    </button>
+
+
+                    <div class="topbar-social-icon me-3 d-none d-md-block">
+                        <ul class="list-inline title-tooltip m-0">
+
+
+
+
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Search input -->
+                <div class="search-wrap" id="search-wrap">
+                    <div class="search-bar">
+                        <input class="search-input form-control" placeholder="Search" />
+                        <a href="#" class="close-search toggle-search" data-target="#search-wrap">
+                            <i class="mdi mdi-close-circle"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="d-flex">
+                    <div class="dropdown d-none d-lg-inline-block">
+                        <button type="button" class="btn header-item toggle-search noti-icon waves-effect"
+                            data-target="#search-wrap">
+                            <i class="mdi mdi-magnify"></i>
+                        </button>
+                    </div>
+
+
+
+                    <div class="dropdown d-none d-lg-inline-block ms-1">
+                        <button type="button" class="btn header-item noti-icon waves-effect" data-toggle="fullscreen">
+                            <i class="mdi mdi-fullscreen"></i>
+                        </button>
+                    </div>
+
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item noti-icon waves-effect"
+                            id="page-header-notifications-dropdown" data-bs-toggle="dropdown" aria-haspopup="true"
+                            aria-expanded="false">
+                            <i class="mdi mdi-bell-outline bx-tada"></i>
+                            <span class="badge bg-danger rounded-pill">3</span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0"
+                            aria-labelledby="page-header-notifications-dropdown">
+                            <div class="p-3">
+                                <div class="row align-items-center">
+                                    <div class="col">
+                                        <h6 class="m-0"> Notifications </h6>
+                                    </div>
+                                    <div class="col-auto">
+                                        <a href="#!" class="small"> View All</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div data-simplebar style="max-height: 230px;">
+                                <a href="#" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi1 rounded-circle font-size-16">
+                                                <i class="mdi mdi-passport text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Visa Expiry Reminders</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">John Doe’s visa expires in 30 days.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                                            </div>
+                                        </div>
+                                        <!-- Read/Unread Indicator -->
+                                        <div class="ms-auto">
+                                            <span class="read-indicator unread" data-bs-toggle="tooltip"
+                                                title="Mark as Read"></span>
+                                        </div>
+                                    </div>
+                                </a>
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <!-- <img src="assets/images/users/avatar-3.jpg"
+                                            class="me-3 rounded-circle avatar-xs" alt="user-pic"> -->
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi2 rounded-circle font-size-16">
+                                                <i class="mdi mdi-file-document text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Missing Documents Alerts</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">3 employees have incomplete right-to-work documents.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                                            </div>
+                                        </div>
+                                        <!-- Read/Unread Indicator -->
+                                        <div class="ms-auto">
+                                            <span class="read-indicator read" data-bs-toggle="tooltip"
+                                                title="Mark as Unread"></span>
+                                        </div>
+                                    </div>
+
+                                </a>
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi3 rounded-circle font-size-16">
+                                                <i class="mdi mdi-calendar-arrow-left text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Annual Leave Requests</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">Review 4 annual leave requests pending approval.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 3 min ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <a href="" class="text-reset notification-item">
+                                    <div class="media">
+                                        <div class="avatar-xs me-3">
+                                            <span class="avatar-title bg-notifi4 rounded-circle font-size-16">
+                                                <i class="mdi mdi-close-thick text-white"></i>
+                                            </span>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mt-0 mb-1">Absence Alerts</h6>
+                                            <div class="font-size-13 text-muted">
+                                                <p class="mb-1">David Smith has been absent for 3 consecutive days.</p>
+                                                <p class="mb-0"><i class="mdi mdi-clock-outline"></i> 1 hours ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="p-2 border-top">
+                                <a class="btn btn-sm btn-link font-size-14 w-100 text-center" href="javascript:void(0)">
+                                    <i class="mdi mdi-arrow-right-circle me-1"></i> View More..
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dropdown d-inline-block">
+                        <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <img class="rounded-circle header-profile-user" src="assets/images/users/avatar-7.jpg"
+                                alt="Header Avatar">
+                            <span class="d-none d-xl-inline-block ms-1">James</span>
+                            <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end">
+                            <!-- item-->
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-account-circle-outline font-size-16 align-middle me-1"></i>
+                                Profile</a>
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-wallet-outline font-size-16 align-middle me-1"></i> My Wallet</a>
+                            <a class="dropdown-item d-block" href="#"><span
+                                    class="badge badge-success float-end">11</span><i
+                                    class="mdi mdi-cog-outline font-size-16 align-middle me-1"></i> Settings</a>
+                            <a class="dropdown-item" href="#"><i
+                                    class="mdi mdi-lock-open-outline font-size-16 align-middle me-1"></i> Lock
+                                screen</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item text-danger" href="#"><i
+                                    class="mdi mdi-power font-size-16 align-middle me-1 text-danger"></i> Logout</a>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== Left Sidebar Start ========== -->
+        <div class="vertical-menu">
+
+            <div data-simplebar class="h-100">
+
+
+                <!-- <div class="user-sidebar text-center">
+                    <div class="dropdown">
+                        <div class="user-img">
+                            <img src="assets/images/users/avatar-7.jpg" alt="" class="rounded-circle">
+                            <span class="avatar-online bg-success"></span>
+                        </div>
+                        <div class="user-info">
+                            <h5 class="mt-3 font-size-16 text-white">James Raphael</h5>
+                            <span class="font-size-13 text-white-50">Administrator</span>
+                        </div>
+                    </div>
+                </div> -->
+
+
+
+                <!--- Sidemenu -->
+                <div id="sidebar-menu">
+                    <!-- Left Menu Start -->
+                    <ul class="metismenu list-unstyled" id="side-menu">
+                        <li class="menu-title"></li>
+
+                        <li>
+                            <a href="admin-index.html" class="waves-effect">
+                                <i class="dripicons-home"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="javascript: void(0);" class="has-arrow waves-effect locked-content-menu">
+                                <i class="dripicons-user"></i>
+                                <span>Employee</span>
+                            </a>
+                            <ul class="sub-menu" aria-expanded="false">
+                                <li><a href="admin-new-employee.html">Add New</a></li>
+                                <li><a href="admin-employee-list-migrant.html">Migrant Employees</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="admin-calendar.html" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-calendar"></i>
+                                <span>Calendar</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-migrant-reporting.html" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-to-do"></i>
+                                <span>Migrant Reporting</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-cos-apps.html" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-device-tablet"></i>
+                                <span>COS Apps</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-solicitor.html" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-microphone"></i>
+                                <span>Speak to solicitor</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.points.homeoffice.gov.uk/gui-sms-jsf/home/SMS-003-Home.faces"
+                                target="_blank" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-message"></i>
+                                <span>Access SMS</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.gov.uk/view-right-to-work" target="_blank"
+                                class=" waves-effect locked-content-menu">
+                                <i class="dripicons-briefcase"></i>
+                                <span>Access Right to Work Check</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="javascript: void(0);" class="has-arrow waves-effect locked-content-menu">
+                                <i class="dripicons-exit"></i>
+                                <span>Leave Management</span>
+                            </a>
+                            <ul class="sub-menu" aria-expanded="false">
+                                <li><a href="add-leave.html">Add Leave</a></li>
+                                <li><a href="admin-leave-management.html">Leaves</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="admin-attendance.html" class="waves-effect locked-content-menu">
+                                <i class="dripicons-checkmark"></i>
+                                <span>Attendance</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admin-settings.html" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-gear"></i>
+                                <span>Settings</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="support.html" class=" waves-effect locked-content-menu">
+                                <i class="dripicons-headset"></i>
+                                <span>Support</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <!-- Sidebar -->
+            </div>
+        </div>
+        <!-- Left Sidebar End -->
+
+        <!-- ============================================================== -->
+        <!-- Start right Content here -->
+        <!-- ============================================================== -->
+        <div class="main-content">
+
+            <div class="page-content">
+
+                <!-- start page title -->
+                <div class="page-title-box">
+                    <div class="container-fluid">
+                        <div class="row align-items-center">
+                            <div class="col-sm-6">
+                                <div class="page-title">
+                                    <h4>Welcome back, James!</h4>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end page title -->
+
+
+                <div class="container-fluid">
+
+                    <div class="page-content-wrapper">
+
+
+                        <div class="row">
+
+                            <div class="col-xl-7">
+                                <div class="row">
+                                    <div class="col-xl-6 col-md-6">
+                                        <div class="card">
+                                            <div class="card-body stats">
+                                                <h4 class="header-title mb-4 float-sm-start">
+                                                    Migrant Employees</h4>
+
+                                                <i class="mdi mdi-airplane-takeoff"></i>
+                                                <br />
+                                                <div class="">
+                                                    <div class="mini-stat-icon mx-auto mb-0 mt-0">
+
+                                                    </div>
+                                                    <h5 class="font-size-22 locked-content">58</h5>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+
+                                    <div class="col-xl-6 col-md-6">
+                                        <div class="card">
+                                            <div class="card-body stats">
+                                                <h4 class="header-title mb-4 float-sm-start">
+                                                    Non-Migrant <br />Employees</h4>
+
+                                                <i class="mdi mdi-pin"></i>
+                                                <br />
+                                                <div class="">
+                                                    <div class="mini-stat-icon mx-auto mb-0 mt-0">
+
+                                                    </div>
+                                                    <h5 class="font-size-22 locked-content">136</h5>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="col-xl-5 d-none d-md-block">
+                                <div class="row">
+                                    <div class="col-xl-12 col-md-12">
+                                        <div class="card">
+                                            <div class="card-body admin-db-sticky">
+                                                <img src="assets/images/admin-db-1.png">
+                                                <h5 class="today-date"></h5>
+                                                <!-- <p class="mb-0">You have</p> -->
+                                                <a href="">
+                                                    <div class="d-flex align-items-center mb-2 locked-content">
+                                                        <p class="count-d mb-0 element-1">14</p>
+                                                        <p class="mb-0">Pending Leave Approvals</p>
+                                                    </div>
+                                                </a>
+                                                <a href="">
+                                                    <div class="d-flex align-items-center locked-content">
+                                                        <p class="count-d mb-0 element-2">22</p>
+                                                        <p class="mb-0">Tasks to Complete</p>
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- new row -->
+                        <div class="row">
+                            <div class="col-xl-4">
+                                <div class="card locked-feature">
+                                    <div class="card-body clock-in-section">
+                                        <div class="d-flex justify-content-between">
+                                            <h4 class="header-title mb-2">Clock-In/Out</h4>
+                                            <select class="form-select leave-select" id="">
+                                                <option value="">Today</option>
+                                                <option value="">Yesterday</option>
+                                                <option selected="" value="">This Week</option>
+                                                <option value="">This Month</option>
+                                            </select>
+                                        </div>
+                                        <div class="lock-overlay">
+                                            <i class="mdi mdi-lock-outline"></i>
+                                        </div>
+                                        <div class="locked-content">
+                                            <div class="clock-in-out ">
+
+                                                <p class="clock-in-out-date"><b>12th February</b></p>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-success"><i
+                                                                class="mdi mdi-clock-in fs-6 me-1"></i>09:15</span>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-danger"><i
+                                                                class="mdi mdi-clock-out fs-6 me-1"></i>05:15</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-2.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Doglas Martini</b></p>
+                                                            <p class="emp-dep">IT</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-success"><i
+                                                                class="mdi mdi-clock-in fs-6 me-1"></i>09:00</span>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-danger"><i
+                                                                class="mdi mdi-clock-out fs-6 me-1"></i>02:35</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-4.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Brian Villalobos</b></p>
+                                                            <p class="emp-dep">Marketing</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-success"><i
+                                                                class="mdi mdi-clock-in fs-6 me-1"></i>09:20</span>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <!-- use badge-not-clocked-out class if the employee is not yet clocked out, to hide the badge -->
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-danger badge-not-clocked-out"><i
+                                                                class="mdi mdi-clock-out fs-6 me-1"></i>05:15</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-5.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-success"><i
+                                                                class="mdi mdi-clock-in fs-6 me-1"></i>09:45</span>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-danger"><i
+                                                                class="mdi mdi-clock-out fs-6 me-1"></i>06:15</span>
+                                                    </div>
+                                                </div>
+
+                                                <p class="clock-in-out-date"><b>13th February</b></p>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-5.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-success"><i
+                                                                class="mdi mdi-clock-in fs-6 me-1"></i>09:45</span>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-danger"><i
+                                                                class="mdi mdi-clock-out fs-6 me-1"></i>06:15</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-5.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-success"><i
+                                                                class="mdi mdi-clock-in fs-6 me-1"></i>09:45</span>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-danger"><i
+                                                                class="mdi mdi-clock-out fs-6 me-1"></i>06:15</span>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                            <button class="btn btn-primary w-100 bg-black-100 mt-3">View All
+                                                Attendance
+                                            </button>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                            <div class="col-xl-4">
+                                <div class="card locked-feature">
+                                    <div class="card-body attendance-section">
+                                        <div class="d-flex justify-content-between">
+                                            <h4 class="header-title mb-2">Attendance Overview</h4>
+                                            <select class="form-select leave-select" id="">
+                                                <option value="">Today</option>
+                                                <option selected="" value="">Yesterday</option>
+                                                <option value="">This Week</option>
+                                                <option value="">This Month</option>
+                                            </select>
+                                        </div>
+                                        <div class="lock-overlay">
+                                            <i class="mdi mdi-lock-outline"></i>
+                                        </div>
+                                        <div class="locked-content">
+                                            <!-- <div id="pie_chart" class="apex-charts" dir="ltr"></div> -->
+                                            <img src="assets/images/chart-1.jpg" class="locked-chart1-dummy">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                            <div class="col-xl-4">
+                                <div class="card locked-feature">
+                                    <div class="card-body attendance-section">
+                                        <div class="d-flex justify-content-between">
+                                            <h4 class="header-title mb-2">Employees</h4>
+                                            <select class="form-select leave-select" id="">
+                                                <option selected="" value="">All</option>
+                                                <option value="">Finance</option>
+                                                <option value="">Marketing</option>
+                                                <option value="">IT</option>
+                                                <option value="">HR</option>
+                                            </select>
+                                        </div>
+                                        <div class="lock-overlay">
+                                            <i class="mdi mdi-lock-outline"></i>
+                                        </div>
+                                        <div class="locked-content">
+                                            <div class="employee-list-dashboard">
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-finance">Finance</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-marketing">Marketing</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-it">IT</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-hr">HR</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-finance">Finance</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-it">IT</span>
+                                                    </div>
+                                                </div>
+
+                                                <div
+                                                    class="d-flex align-items-center justify-content-between mb-3 p-2 border border-dashed br-5">
+                                                    <div class=" d-flex align-items-center">
+                                                        <img src="assets/images/users/avatar-7.jpg" alt="User Image"
+                                                            class="rounded-circle w-15 h-15">
+                                                        <div>
+                                                            <p class="emp-name"><b>Daniel Esbella</b></p>
+                                                            <p class="emp-dep">Finance</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center">
+                                                        <a href="javascript:void(0);" class="link-default me-2"></a>
+                                                        <span
+                                                            class="fs-10 fw-medium d-inline-flex align-items-center badge badge-hr">HR</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <button class="btn btn-primary w-100 bg-black-100 mt-3">View All
+                                                Employees</button>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- new row -->
+                        <div class="row">
+                            <div class="col-xl-7">
+                                <div class="card locked-feature">
+                                    <div class="card-body to-do-body">
+                                        <h4 class="header-title mb-4">Things to do<span
+                                                class="badge rounded-pill bg-info ml-1 badge-0">3</span></h4>
+                                        <div class="lock-overlay">
+                                            <i class="mdi mdi-lock-outline"></i>
+                                        </div>
+                                        <div class="locked-content">
+                                            <div class="to-do-task">
+                                                <div class="to-do-col">
+                                                    <i class="mdi mdi-file-document"></i>
+                                                    <div class="to-do">
+                                                        <h5>Missing Documents</h5>
+                                                        <p>5 employees have missing documents. </p>
+                                                        <p class="date">Today, 08:00 PM</p>
+                                                    </div>
+                                                </div>
+                                                <button class="btn btn-primary btn-action">Upload</button>
+                                            </div>
+
+                                            <div class="to-do-task">
+                                                <div class="to-do-col">
+                                                    <i class="mdi mdi-calendar-arrow-left"></i>
+                                                    <div class="to-do">
+                                                        <h5>Pending Leave Approvals</h5>
+                                                        <p>Review 4 time-off requests awaiting approval.</p>
+                                                        <p class="date">Thu, 20 Jan 2025</p>
+                                                    </div>
+                                                </div>
+                                                <button class="btn btn-primary btn-action">View</button>
+                                            </div>
+
+                                            <div class="to-do-task">
+                                                <div class="to-do-col">
+                                                    <i class="mdi mdi-clock-alert"></i>
+                                                    <div class="to-do">
+                                                        <h5>Time Tracking Issues</h5>
+                                                        <p>6 employees have incomplete time logs.</p>
+                                                        <p class="date">Thu, 20 Jan 2025</p>
+                                                    </div>
+                                                </div>
+                                                <button class="btn btn-primary btn-action">Review</button>
+                                            </div>
+
+                                            <div class="to-do-task">
+                                                <div class="to-do-col">
+                                                    <i class="mdi mdi-passport"></i>
+                                                    <div class="to-do">
+                                                        <h5>Visa Expiry Alerts</h5>
+                                                        <p>3 employees’ visas are expiring soon. </p>
+                                                        <p class="date">Thu, 20 Jan 2025</p>
+                                                    </div>
+                                                </div>
+                                                <button class="btn btn-primary btn-action">Review Now</button>
+                                            </div>
+
+                                            <div class="to-do-task">
+                                                <div class="to-do-col">
+                                                    <i class="mdi mdi-text-box-check"></i>
+                                                    <div class="to-do">
+                                                        <h5>Right-to-Work Checks</h5>
+                                                        <p>2 employees need right-to-work verification.</p>
+                                                        <p class="date">Thu, 20 Jan 2025</p>
+                                                    </div>
+                                                </div>
+                                                <button class="btn btn-primary btn-action">Take action</button>
+                                            </div>
+
+                                            <div class="to-do-task">
+                                                <div class="to-do-col">
+                                                    <i class="mdi mdi-certificate"></i>
+                                                    <div class="to-do">
+                                                        <h5> COS Applications</h5>
+                                                        <p>1 Certificate of Sponsorship application needs submission.
+                                                        </p>
+                                                        <p class="date">Thu, 20 Jan 2025</p>
+                                                    </div>
+                                                </div>
+                                                <button class="btn btn-primary btn-action">View</button>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-5">
+                                <div class="card  locked-feature">
+                                    <div class="card-body">
+                                        <h4 class="header-title mb-4">Employees By Department</h4>
+                                        <div class="lock-overlay">
+                                            <i class="mdi mdi-lock-outline"></i>
+                                        </div>
+                                        <div class="locked-content">
+                                            <!-- <div id="bar_chart" class="apex-charts" dir="ltr"></div> -->
+                                            <img src="assets/images/chart-2.jpg" class="locked-chart2-dummy">
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div> <!-- container-fluid -->
+        </div>
+        <!-- End Page-content -->
+
+        <footer class="footer">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-6">
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="text-sm-end d-none d-sm-block">
+                            <script>document.write(new Date().getFullYear())</script> © IRS Limited.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- end main content-->
+
+    </div>
+    <!-- END layout-wrapper -->
+
+
+
+    <!-- Right bar overlay-->
+    <div class="rightbar-overlay"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/libs/jquery/jquery.min.js"></script>
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/metismenu/metisMenu.min.js"></script>
+    <script src="assets/libs/simplebar/simplebar.min.js"></script>
+    <script src="assets/libs/node-waves/waves.min.js"></script>
+
+
+    <script src="assets/js/pages/dashboard.init.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <!-- Custom JS -->
+
+
+    <!-- Plugin Js-->
+    <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+    <!-- demo js-->
+    <script src="assets/js/pages/apexcharts.init.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+    <script>
+
+        //-------------- Function to get today's date in the required format ---------------------//
+        function formatDate() {
+            const today = new Date();
+            const options = { day: "numeric", month: "long", year: "numeric" };
+
+            // Format date (e.g., 5th March, 2025)
+            let day = today.getDate();
+            let suffix = getDaySuffix(day);
+            let formattedDate = `${day}${suffix} ${today.toLocaleDateString("en-GB", options).split(" ")[1]}, ${today.getFullYear()}`;
+
+            // Insert into the HTML
+            document.querySelector(".today-date").textContent = formattedDate;
+        }
+
+        // Function to get the correct suffix for the day
+        function getDaySuffix(day) {
+            if (day > 3 && day < 21) return "th";
+            switch (day % 10) {
+                case 1: return "st";
+                case 2: return "nd";
+                case 3: return "rd";
+                default: return "th";
+            }
+        }
+
+        formatDate();
+    </script>
+
+</body>
+
+</html>
